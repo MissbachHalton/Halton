@@ -1,0 +1,15 @@
+Verkabelung für LED Downlights
+
+Verkabelung von Downlights mit lösbaren 5-poligen, mechanisch codierten, Steckverbindern, um die Übergabestellen zwischen Gewerk Lüftungsdecke und Gewerk Elektro zu reduzieren.  Die einzelnen Downlights werden untereinander mit Verbindungskabeln verbunden und sind dadurch intern verdrahtet . Als Liefergrenze an Gewerk Elektro wird seitens des Deckenherstellers je Deckenbereich bzw. je Leuchtenkreis eine Anschlussbuchse beigestellt. Es können maximal 20 Downlights zusammengefasst werden. Die Verkabelung ist sowohl für DALI-fähige Downlights (5-polige Versorgung) als auch für nicht dimmbare Downlightsgeeignet.
+
+Anzahl der verbunden LED Downlights: 00 Stück
+
+Die Festlegung der Leuchtenkreise bzw. Deckenbereiche erfolgt in Abstimmung zwischen Deckenherstellerund Auftraggeber im Zuge der Werks- und Montageplanung.
+
+Die Versorgung der zur Verfügung gestellten Anschlusspunkte erfolgt durch den auftraggeberseitigen Nachunternehmer Elektro.
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HB-HCL-DL-SV
+
+Komplett liefern und montieren.
+

@@ -1,0 +1,13 @@
+HCL Retrofit LED Leuchte, ca. 600mm, 2 R, V2A, DALI
+
+gem. Vorbeschrieb
+
+Ausführung:
+Länge: Ca. 600 mm
+Anzahl LED Reflektoren: 2 Stück
+Oberfläche: Chromnickelstahl, Werkstoffnummer 1.4301, einseitig im Duplo-Verfahren behandelt (mit 320er Korn geschliffen und gebürstet)
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+Leistung: ca. 17 W
+Lichtstrom: ca. 1.717 lm
+Lichtfarbe: 4000 K
+

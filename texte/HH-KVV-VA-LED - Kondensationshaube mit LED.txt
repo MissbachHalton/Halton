@@ -1,0 +1,35 @@
+Kondensationshaube mit LED
+
+Küchenlüftungshaube mit Kondensationseinrichtung,  integrierter LED Beleuchtung, zertifiziert nach den HACCP-Richtlinien,  bestehend aus:
+
+Dimensionierung
+Die Festlegung der Luftmenge sowie der Haubenabmessungen erfolgt gem. EN 16282-1 oder VDI 2052. Die Dimensionierung der Abluftanschluss-Stutzen erfolgt gem. EN 16282-2.
+
+Gehäuse
+Die Küchenlüftungshaube besteht aus mindestens 1 mm starkem, gebürstetem Chromnickelstahl, Werkstoff-Nr. 1.4307 (AISI 304L). Die unteren Schweißnähte sind durchgehend flüssigkeitsdicht und verhindern so ein Tropfen von Kondensat und erhöhen Robustheit, Reinigungsfähigkeit und optisches Erscheinungsbild. Sämtliche sichtbaren Schweißnähte sind dem Schliffbild angepasst. Die Haubenstirnseiten werden doppelwandig ausgeführt, um das Kondensationsrisiko zu verringern.
+
+Kondensationseinrichtung
+Kondensat-Prallbleche aus Chromnickelstahl, Werkstoff-Nr. 1.4307 (AISI 304L), führen zur teilweisen Kondensation des von der Spülmaschine freigesetzten Wasserdampfes an den Oberflächen der Haube. Aufgrund der speziellen Konstruktion und Geometrie der Kondensationshaube wird ein Abtropfen verhindert und das anfallende Kondensat in der vierseitig umlaufenden Rinne gesammelt. Über einen zentralen Ablaufpunkt kann dieses abgeführt werden. Die Kondensationsbleche können entnommen werden uns sind für die Reinigung in konventionellen Geschirrspülmaschinen geeignet.
+
+Abluftstutzen
+An der Oberseite des Abluftgehäuses werden entsprechend der ermittelten Luftmenge in erforderlicher Anzahl und Größe Abluftstutzen angebracht. Die Höhe der Abluftstutzen beträgt 40mm. Jeder Abluftstutzen ist luftdicht ausgeführt und mit einer Vorrichtung zur werkzeuglosen Luftmengenfeineinstellung ausgerüstet.
+
+TAB-Anschlüsse und Luftstromausgleich
+Der Abluft-Volumenstrom kann über die integrierten TAB™-Messbuchsen ermittelt werden. Die Anschlussstutzen für die Abluft werden inklusive Dichtung und Reguliereinrichtungen zur Feineinstellung geliefert. Der Abgleich des Lüftungskanalnetzes ist durch den auftraggeberseitigen Nachunternehmer Lüftung durchzuführen.
+
+LED Beleuchtung
+Die Lüftungshaube ist mit LED-Röhren ausgerüstet, wodurch eine Leuchtstärke von ca. 500 Lux auf der Arbeitsfläche erreicht wird.
+Der Hersteller kann ein beleuchtetes Firmenlogo (ca. 110 x 30mm) im Sichtbereich der Lüftungshaube positionieren.
+
+Technische Daten
+Haubenlänge: mm
+Haubentiefe: mm
+Haubenhöhe: mm
+Abluftmenge: m³/h
+Schutzart Beleuchtung: IP65
+Druckverlust Abluft: ca. 40-50 Pa
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-KVV-VA-LED
+
+liefern
+

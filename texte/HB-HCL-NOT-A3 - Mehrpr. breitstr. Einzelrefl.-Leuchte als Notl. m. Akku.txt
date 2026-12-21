@@ -1,0 +1,23 @@
+Mehrpreis breitstrahlende  LED  Einzelreflektorleuchte als  einzelbatterieversorgte Notbeleuchtung
+
+Erweiterung der breitstrahlenden Einzelreflektorleuchte um eine LiFePO4- oder NiMH-Einzelbatterie zur automatischen Umschaltung auf Notbetrieb bei Ausfall der Stromversorgung. Der Betrieb der Leuchte ist im Notstrombetrieb für 3 Stunden vorgesehen. Betrieb als kombinierte Notleuchte in Bereitschaftsschaltung. Durch diese Schaltung könnten Leuchten der Allgemeinbeleuchtung gleichzeitig als Sicherheitsleuchte verwendet werden.
+Die Leuchten werden mit einer zweifarbigen Status-LED zur Anzeige des Zustands des Akkus und der Leuchte ausgestattet. Ferner ist ein Taster zum manuellen Funktionstest integriert. 
+Standardmäßig wird alle 7 Tage ein Funktionstest und alle 52 Wochen ein Betriebsdauertest automatisch durchgeführt. Bei Vorhandensein einer geeigneten DALI-Steuerung können diese Tests individuell ausgelöst werden.
+
+Die in der Leuchte verbauten Akkumulatoren haben eine erwartete Lebensdauer von 4 Jahren. 
+
+Schutzklasse:  II
+Netzeingang:  230V AC
+Schaltleistung:  250 VA
+Umschaltzeit:  < 0,5s
+Umgebungstemperatur:  +5°C bis +50°C
+Notlichtbetriebsstrom:  ca. 15%
+Bemessungsbetriebsdauer:  3h
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HB-HCL-NOT-A3
+
+komplett liefern und montieren
+
+Mehrpreis EUR
+

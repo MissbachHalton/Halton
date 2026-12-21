@@ -1,0 +1,28 @@
+\kerning2 Pneumatische Fettbrandlöschanlage mit hohem Düsenabstand\kerning0  - 30l
+
+gem. Vorbeschrieb
+
+Geschützte Objekte:
+Bereich:  Küche Wandkochblock
+f3 1 Stk. Fritteuse
+1 Stk. Grill-/Bratplatte
+1 Stk. Kippbratpfanne
+1 Stk. Herd
+1 Stk. Induktionsherd
+Salamander: nicht geschützt (Text nur wenn Salamander vorhanden)
+
+Lösch-System bestehend aus:
+f3 1 Stk. Löschmittelbehälter 30 Liter
+X Stk .Feinsprühdüse Typ P1
+X Stk . Feinsprühdüse Typ P2
+1 Stk. Pneumatische Handauslösung
+XStk.  Branderkennungselement Standard
+X Stk.  Branderkennungselement Geschützt (in Verbindung mit UV-C)
+3 Stk. Druckschalter mit Kontakten zur Geräteabschaltung und Alarmweiterleitung
+Rohrleitungssystem  (1-Rohrleitungs-System / 2-Rohrleitungs-System)
+
+\kerning2 Errichter: Halton Foodservice GmbH
+Typ: FSS-PF-PHANTOM-30L\kerning0
+
+liefern und montieren
+

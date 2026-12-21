@@ -1,0 +1,58 @@
+ANSUL-Löschanlage "PIRANHA"
+
+Die Ansul- Restaurant-Brandschutzanlage "PIRANHA" ist eine Löschanlage, welche nach automatischer Auslösung, (eine manuelle Auslösung über Handseilzug ist ebenfalls möglich) vorher projektierte Durchflussmengen des Flüssiglöschmittels "PRX" über ein gepresstes Rohrsystem in die Lüftungsdecke/-haube sowie deren Abluftkanalstutzen und weiters auf die Kochoberflächen sprüht. 
+Nach vollständiger Entleerung des Flüssiglöschmittels wird mittels
+Umschaltmechanismus Kaltwasser auf die Kochoberflächen und
+Haubenfläche gesprüht. Hierzu ist bauseits ein Kaltwasseranschluss 1"
+sowie ein Kugelhahn an jedem AUTOMAN herzustellen. Im AUTOMAN
+wird ein automatisches Kaltwasserabsperrventil installiert.
+
+Im Brandfallerfolgt weiters eine Signalweitergabe über potentialfreie
+Kontakte, an, falls vorhanden, bauseitige Gebäudeleittechnik und/oder
+Brandmeldezentrale.
+
+PIRANHA Systeme:
+PIRANHA 7 - PIRANHA 10 - PIRANHA 13
+
+Bereich(e): 
+
+Anlage 1: 2-Tank-System (PIRANHA 7 + PIRANHA 10)
+Anlage 2: 3-Tank-System (2 x PIRANHA 13 + PIRANHA 7)
+Anlage 3: 1-Tank-System (PIRANHA 10)
+
+Auslegung gem. Entwurfsplan HALTON Stand Index  "b" : 17.01.2018!
+
+Mechanische AuslöseeinheitANSUL AUTOMAN
+mit werkseitig eingestelltem Druckregulator.
+
+Inklusive 3 potentialfreien Kontakten zur Signalweitergabe an
+entsprechende bauseitige Einrichtungen, z.b. Gebäudeleittechnik,
+Brandmeldezentrale.
+Anzahl: 1 Stück
+
+Strahldüsen und Detektoren inkl. Schmelzloten
+Art und Anzahl nach Projektierung!
+
+Anordnungder Kanaldüsen in den Abluftstutzen
+Anordnung der Balken/-Haubendüsen in der Lüftungsdecke/Ablufthaube
+Anordnung der Gerätedüsen oberhalb der Kochoberfläche (Höhe
+variabel) Schutzkappen auf den Düsen schützen vor Verschmutzung.
+
+Drahtseil (d = 1,5 mm) der automatischen (und manuellen) Auslösung
+wird in Schutzrohren aus verzinktem Stahl (d = 18mm), ausgehend vom ANSUL AUTOMAN und der Handauslösung, zwischen den einzelnen Detektoren verbunden. Verrohrung im sichtbaren Bereich in Edelstahl 1.4301. Hierfür werden spezielle Fittings mit integrierter Umlenkrolle verwendet. Die Handauslösung 155 x 155 x 50 mm, eingebaut in einer Edelstahlbox 1.4301 mit Sicherungsstift, wird an einer vorgegebenen Position an der Wand befestigt.
+
+In dieser Position ausserdem enthalten:
+\kerning2 Einmalige Auslegung, Lieferung, Durchführung der Anlagenmontage durch Fachpersonal des Lüftungsdecken/-hauben-Herstellers, zertifiziert durch Löschanlagenhersteller, einmalige Übergabe und Inbetriebnahme, An- und Abreise des Montagepersonals -jedoch ohne Abnahme durch einen Sachverständigen (ist separat anzufragen und zu beauftragen).\kerning0
+
+HINWEIS : Die PIRANHA ANSUL ist nicht VDS Zertifiziert.
+
+Bauseits muss erfolgen:
+\kerning2 Anschluss der im ANSUL AUTOMAN integrierten potentialfreien Kontakte. Gemäss DIN EN 16282-7:2017 muss damit im Brandfall die Energiezufuhr der Küchengeräte unterbrochen werden. Ebenfalls soll die Zuluftanlage abgeschaltet werden, die Abluftanlage jedoch weiter betrieben werden. Falls vorhanden, kann eine Signalweitergabe an eine Brandmeldeanlage und/oder die Gebäudeleittechnik erfolgen. Betreffend Abschaltung der Ab- und Zuluft-Anlage sowie für evt. notwendige Signalweiterleitungen ist auch das projektspezifische Brandschutzkonzept zu berücksichtigen.
+Außerdem muss ein Kaltwasseranschluss 1" sowie ein abschließbarer Kugelhahn an jedem AUTOMAN hergestellt werden. Die bauseitige Wasserversorgung kann entweder durch Anschluss an eine nasse Sprinklerleitung oder alternativ durch eine separate Leitung, direkt von der Hauswasserstation abgehend (dabei ist auf eine sichere Trennung des Löschwassers vom Trinkwasser gem. DIN EN1717 zu achten), erfolgen. Anforderungen an die Kaltwasserversorgung: Versorgungsruck mind. 3,0 bar, max. 6,9bar. Wasserdurchfluss im Brandfall: 38 l/min pro Tank für die Dauer von ca. 10 min. -  Der Durchflusswert ist bei Mehrtanksystemen zu addieren.
+Herstellung von Wand- oder Deckendurchbrüchen, sofern für Rohrleitungsführung erforderlich.
+\kerning0
+Fabrikat: Halton Foodservice GmbH
+Typ: FSS-ANSUL-PIRANHA
+
+komplett liefern und montieren
+

@@ -1,0 +1,48 @@
+Kondensationshaube mit LED
+
+Küchenlüftungshaube mit Kondensationseinrichtung, integrierter LED Beleuchtung, zertifiziert nach den HACCP-Richtlinien, entwickelt für MEIKO Spülmaschinen, bestehend aus:
+
+Gehäuse
+Die Lüftungshaube besteht aus 1 bis 3 mm starkem, gebürstetem Chromnickelstahl, Werkstoff-Nr. 1.4301 (AISI 304). Die unteren Schweißnähte sind durchgehend flüssigkeitsdicht und verhindern so ein Tropfen von Kondensat und erhöhen Robustheit, Reinigungsfähigkeit und optisches Erscheinungsbild. Sämtliche sichtbaren Schweißnähte sind dem Schliffbild angepasst.
+
+Kondensationseinrichtung
+Kondensat-Prallbleche aus Chromnickelstahl, Werkstoff-Nr. 1.4301 (AISI 304), führen zur teilweisen Kondensation des von der Spülmaschine freigesetztenWasserdampfes an den Oberflächen der Haube. Aufgrund der speziellen Konstruktion und Geometrie der Kondensationshaube wird ein Abtropfen verhindert und das anfallende Kondensat in der vierseitig umlaufenden Rinne gesammelt. Über einen zentralen Ablaufpunkt kann dieses abgeführt werden. Die Kondensationsbleche können entnommen werden uns sind für die Reinigung inkonventionellen Geschirrspülmaschinen geeignet.
+
+Abluftausschnitt inkl. Jalousie-Klappe
+An der Oberseite des Abluftgehäuses wird ein Abluftausschnitt in der erforderlichen Größe hergestellt und eine Abluft-Jalousieklappe aus Chromnickelstahl zur Einstellung der Luftströme mittels Handhebel montiert.
+(Optional kann die Abluftklappe mit einem elektrischen Stellantrieb versehen werden - Aufpreis)
+Der Abgleich des Lüftungskanalnetzes ist durch den auftraggeberseitigen Nachunternehmer Lüftung durchzuführen.
+
+Vertikale Verblendung
+Vertikale Verblendung aus Chromnickelstahl, Werkstoff Nr. 1.4301, einseitig im Duplo-Verfahren behandelt (mit 320er Korn geschliffen und gebürstet), Materialstärke mindestens 1 mm. Höhe, mit integrierten Revisionsöffnungen.
+Höhe zwischen Haubenoberkante und abgehängter Decke oder Rohdecke maximal 450 mm.
+
+LED Beleuchtung
+Die Lüftungshaube ist mit dem Halton Culinary Light LED-Lichtsystem ausgestattet, das speziell für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt auf die Reflexionsminderung in Verbindung mit Edelstahloberflächen, entwickelt wurde.
+Halton Culinary Light berücksichtigt speziell psycho-physiologische Aspekte wie Sehkomfort und Wohlbefinden sowie visuelle Ergonomie als auch Wirtschaftlichkeit und Betriebssicherheit. Gemäß DIN EN 12464 wird durch die spezielle Konstruktion der Reflektoren mit einem Abschirmwinkel von 35° die Blendung des Personals in dessen Gesichtsfeld vermieden (UGR < 19). Das Licht wird durch die Reflektoren gerichtet und tritt durch die speziell abgestimmte Streuscheibe homogen und leicht diffus aus. Die Kombination dieser beiden Effekte lässt Form und Struktur von Gegenständen deutlicher und kontrastreicher erscheinen (Modelling).
+Der Einsatz von hocheffizienten, neutralweißen LED‘ s mit einer Lichtfarbe von 4.000K bei gleichzeitiger hoher Farbwiedergabe Ra >80 sorgt für eine unverfälschte Wahrnehmung der betrachteten Gegenstände und Speisen.
+Die SELV-konform betriebenen LED-Platinen sind in eine Aluminiummischkammer eingebettet, wodurch eine ausgezeichnete Wärmeableitung erreicht wird. Eine zusätzliche, satinierte Streuscheibe führt zu einer homogenen Durchmischung des emittierten Lichtes.
+Fugenlos in den Edelstahlgrundkörper eingeklebte ESG-Glasscheiben ermöglichen einfache Reinigung sowie Spritzwasserschutz von mindestens IP 65. 
+Diese Gesamtkonstruktion erlaubt eine einfache und hygienische Reinigung.
+Mit eingebautem Vorschaltgerät, dimm- und adressierbar über DALI-Bus, 230 V, 50/60 Hz. Geeignet für Gleichstrombetrieb.
+Der Hersteller kann ein beleuchtetes Firmenlogo (ca. 110 x 30mm) im Sichtbereich derLüftungshaube positionieren.
+
+Montagematerial
+Montageschiene verzinkt, als Aufhängungspunkt für Befestigung an Rohdecke oder bauseitiger Unterkonstruktion. Montagematerial zur Befestigung an tragfähiger Betondecke im Lieferumfang enthalten.
+
+Technische Daten
+Haubenposition:  Spülmaschineneingang / Spülmaschinenausgang
+Haubenlänge:  000  mm
+Haubentiefe:  000  mm
+Haubenhöhe: 555 mm
+Gewicht: ca.  000  kg
+Abluftmenge:  000  m³/h
+Schutzart Beleuchtung: IP65
+Anschlussleistung Beleuchtung:  43  W
+Druckverlust Abluft: 40-50 Pa
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-HKH-ME-HCL
+
+liefern
+

@@ -1,0 +1,48 @@
+Stützstrahltechnologie mit zweireihigen, vertikal und horizontal ausgerichteten, Luftstrahlen. Der kombinierte Einsatz von Luftlenkdüsen und Luftschleierdüsen  bewirkt eine gezielte Wrasenrichtung sowie eine Vergrößerung des Erfassungsstauraumes.
+
+Die Düsenreihen verlaufen parallel nebeneinander auf gleicher Höhe. Die patentierte Tiefziehform der inneren Düsenreihe führt zu einem waagrechten Stützstrahl, der die Lenkung des Wrasens (Luftlenkdüsen) hinzur Ablufterfassungseinrichtung unterstützt. Die vertikalen Luftschleierdüsen bewirken eine Vergrößerung des Stauraums und tragen somit ebenfalls zur Verbesserung der Ablufterfassung bei.
+
+Die Zuluftstutzen sind mit Drosselklappen zur Einregulierung des Stützstrahlsystemes ausgeführt.  Der Zuluftbedarf beträgt ca. 30m³/h pro lfm. bei  Stützstrahlbalken, die als Anbau bzw. Stirnseite ausgebildet ist, bzw. ca. 40 m³/h pro lfm. bei Stützstrahlbaken, die  als schräger Gewölbeabschluss ausgebildet sind. Insgesamt beträgt die über das Stützstrahlsystem eingebrachte Luftmenge max. 10 % der Gesamt-Zuluftmenge.
+
+Die dem Gewölbe zugewandten Innenflächen des schrägen Stützstrahlbalkens sind zur Vermeidung von Tauwasserbildung mit geschlossenzelligem Zellkautschuk ausgekleidet.
+
+Der benöitgte Vordruck beträgt 25 Pa, anstehendend an den im System beinhalteten Stützventilatoren. Mit Hilfe dieser Stützventilatoren und dazugehöriger Regelungstechnik sorgt das System für den notwendigen Vordruck von 50 - 60 Pa in den Stützstrahlbalken und erreicht so die gewünschte Funktion.
+
+Der Stützlüfter is wartungsfrei und wird in eine strömungs- und schalltechnisch optimierte, achteckige Verteilerbox aus verzinktem Aluminium mit 1 - 4 Anschlussstutzen integriert. Der Stützlüfter ist auf einer verstärkten 1,5mm starken Grundplatte montiert, um Schnwingungen zu reduzieren und somit die Lebensdauer des Lüfters zu erhöhen.
+
+Die Stützlüfterbox ist durch den auftraggeberseitigen Nachunternehmer Lüftung mittels einer DN160 Rohrverbindung fix an das Zuluftkanalnetz anzuschließen. Die Verrohrung zwischen Stützlüfterbox und Capture Jet Anschlussstutzenerfolgt mit DN100 flexiblen bzw. starren Rohren und ist in dieser Position enthalten.
+
+Mittels eines externen Drehzahlstellers mit integriertem Potentiometer, kann die Drehzahl von 1 bis zu 3 Stützlüftern adjustiert werden. Eine ausreichende Anzahl an Drehzahlstellern ist in dieser Position enthalten.
+
+Der Drehzahlsteller ist durch den auftraggeberseitigen Nachunternehmer Elektro anzuklemmen und mit Spannung zu versorgen. Der Betrieb erfolgt parallel mit dem bauseitigen Küchenzuluftgerät.
+
+Das Stützstrahlverfahren berechtigt aufgrund der höheren Erfassungs-effizienzu einer Luftmengenreduzierung bei gleicher Wirkung im Vergleich zu einer herkömmlichen Ablufthaube/Lüftungsdecke von bis zu 25 % bei Berücksichtigung der Luftmengen für den Lenk-Stützstrahl. Das System verfügt über eine aufrechte Testierung nach ASTM 1704.
+
+Gem. VDI 2052 ist die verbesserte Erfassungseffizienz von einem unabhängigen und nach ISO 17025 zertifizierten Prüfinstitut zu bestätigen. Eine Wertung des Angebotes kann nur erfolgen, wenn diese Testierung / Zertifizierung zusammen mit dem Angebot eingereicht wird!
+
+Prüfinstitut: .......................................................................
+
+Testierung Nr. ...................................................................
+
+Material der Stützstrahlbalken: Chromnickelstahl, Werkstoffnummer 1.4301, einseitig im Duplo-Verfahren behandelt (mit 320er Korn geschliffen und gebürstet), Materialstärke mindestens 1 mm.
+
+Die Anordnung der Stützstrahl-Balken muss sowohl an den Stirnseiten als auch an den Längsseiten der Küchenlüftungsdecke, welche nicht an eine raumhohe Wand angrenzen, erfolgen.
+
+Umfang dieser Position:
+Bereich mit verbesserter Erfassung:  Küche, Mittel- und Wandkochblock
+Stützstrahlbalken, als Anbau bzw. Stirnseite ausgebildet:  15,0 lfm
+Sütztstrahlbalken, als schräger Gewölbeabschluss ausgebildet:  17,0 lfm
+Stützlüfter:  6 Stk.
+Die Elemente des Stützstrahl-Systemes werden in der Position Küchenlüftungsdecke übermessen.
+
+Technische Daten:
+Bauhöhe: 300 mm
+Benötigter Vordruck: 25 Pa
+
+Fabrikat: Halton Foodservice GmbH
+Typ: Capture Jet System
+
+komplett liefern und montieren
+
+
+

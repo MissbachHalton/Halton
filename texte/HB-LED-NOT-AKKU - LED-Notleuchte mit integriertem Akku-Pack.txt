@@ -1,0 +1,17 @@
+LED-Notleuchte mit integriertem Akku-Pack zur automatischen Umschaltung bei Notbetrieb. Der Betrieb der Leuchte ist im Notstrombetrieb für 3 Stunden vorgesehen.
+
+Durch diese Schaltung können Leuchten der Allgemeinbeleuchtung gleichzeitig als Sicherheitsleuchte verwendet werden.
+
+Schutzklasse:  II
+Netzeingang:  230V AC
+Schaltleistung:  250 VA
+Umschaltzeit:  < 250ms
+Umgebungstemperatur:   +5°C bis +50°C
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HB-LED-NOT-AKKU
+
+komplett liefern und montieren
+
+Mehrkosten: EUR
+

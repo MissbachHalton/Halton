@@ -1,0 +1,39 @@
+Protecfire Löschanlage 100l
+
+Die protecfire Küchenlöschanlage firespy ist eine VdS zertifizierte Löschanlage, welche nach automatischer oder manueller Auslösung vorher festgelegte Schutzobjekte mit dem Fettbrandlöschmittel Fettex beaufschlagt.
+
+Geschützte Objekte:
+Bereich:  Küche Wandkochblock
+f3 1 Stk. Fritteuse
+1 Stk. Grill-/Bratplatte
+1 Stk. Kippbratpfanne
+1 Stk. Herd
+1 Stk. Induktionsherd
+Salamander: nicht geschützt (Text nur wenn Salamander vorhanden)
+
+Im Brandfall erfolgt eine Signalweitergabeüber potentialfreie Kontakte, die zur Abschaltung und Alarmierung genutzt werden. Die gesamte Löschanlage arbeitet rein mechanisch-pneumatisch und benötigt keinerlei Fremdenergie.
+
+2-Tank System bestehend aus:
+f3 2 Stk. Löschmittelbehälter 50 Liter
+1 Stk. Booster zur Verbindung der beiden Löschmittelbehälter
+40 Stk . Feinsprühdüse Typ fogmatik FM11K
+1 Stk. Pneumatische Handauslösung Typ Küchenschutz
+12 Stk.  Branderkennungselement 93°C Typ Küchenschutz
+3 Stk. Druckschalter mit Kontakten zur Geräteabschaltung und Alarmweiterleitung
+0 - 4 Stk. Rückschlagventil (je nach Bedarf)
+
+Verrohrungzwischen Flüssiglöschmitteltank und Löschdüsen erfolgt in  Edelstahl 1.4301, DN 15 mm, mit den erforderlichen Fittings und Rohrhalterungen.
+
+In dieser Position außerdem enthalten:
+\kerning2 Einmalige Auslegung, Lieferung, Durchführung der Anlagenmontage durch Fachpersonal des Lüftungsdecken/-hauben-Herstellers, zertifiziert durch Löschanlagenhersteller, einmalige Übergabe und Inbetriebnahme, An- und Abreise des Montagepersonals - jedoch ohne Abnahme durch einen Sachverständigen(ist separat anzufragen und zu beauftragen).\kerning0
+
+Bauseits muss erfolgen:
+f3\kerning2 Anschluss der zur Verfügung gestellten Alarmdruckschulter. Gemäß DIN 16282-7:2017 muss damit im Brandfall die Energiezufuhr der Küchengeräte unterbrochen werden. Gemäß Herstellerempfehlung muss zusätzlich die Ab- und Zuluft-Anlage des betreffenden Bereiches abgeschaltet werden. Falls vorhanden, kann eine Signalweitergabe an eine Brandmeldeanlage und/oder Gebauedeleittechnik erfolgen. Dies wird häufig für eine Sachverständigenabnahme vorausgesetzt. Betreffend Abschaltung der Ab- und Zuluft-Anlage sowie für evt. notwendige Signalweiterleitungen ist auch das projektspezifische Brandschutzkonzept zu berücksichtigen.
+Erdung / Potentialausgleich für Lösch- und Steuerleitung gem. Herstellervorgabe bzw. gemäß den aktuell gültigen elektrotechnischen Vorschriften unter Verwendung zugelassener Kontaktelemente.
+Herstellung von Wand- oder Deckendurchbrüchen, sofern für Rohrleitungsführung erforderlich.
+
+\kerning0 Fabrikat: Halton Foodservice GmbH
+Typ:FSS-PF-100L
+
+komplett liefern und montieren
+

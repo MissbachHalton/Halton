@@ -1,0 +1,38 @@
+Engstrahlender Fokusstrahler für LED Einzelreflektor Lichtsystem
+
+entwickelt für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt hinsichtlich Reflexionsminderung auf Edelstahloberflächen. Durch den gezielten Einsatz zweier Leuchtenarten in Form vonbreitstrahlenden Einzelreflektorleuchten sowie engstrahlenden Fokusstrahlern mit hohem Farbwiedergabeindex werden psychophysiologische Aspekte wie Sehkomfort und Wohlbefinden der Mitarbeiter, visuelle Ergonomie zusätzlich erhöht und eine melanopische Lichtwirkung erzielt. Die flächenbündige und fugenreduzierte Integration in das Deckensystem erfüllt höchste Hygieneansprüche und ist HACCP zertifiziert.
+
+Bestehend aus:
+LED Platine, bestückt mit einer hocheffizienten High-Power LED, eingebettet in einen runden Aluminiumkorpus zur optimierten Wärmeableitung und Möglichkeit zur einfachen, werkzeuglosen Verstellung der Lichtrichtung, um punktuell auf der Arbeitsfläche die Lichtstärke zu erhöhen.
+Aluminium- und silberbedampfte Reflektoreinheit als Haltekonstruktion.
+ESG-Klarglasscheiben, Lichttransmission mindestens 91 %, Brandverhalten A1 gem. EN 13501-1, fugenlos in den Grundkörper eingeklebt, wodurch die Reinigung erleichtert und eine Schutzart bis IP54 gewährleistet wird.
+Eingebauter LED-Treiber, dimm- und adressierbar über DALI, 230V, 50/60Hz.
+Interne Durchgangsverdrahtung mit 5-poligem Steckverbinder, mechanisch codiert, wodurch die Position der Leuchten in Verbindung mit den speziellen Befestigungselementen in den Lichtbändern flexibel und einfach verändert werden kann.
+
+Schnittstelle: Durchverdrahtet auf Klemmdose je Lichtband
+Die Anklemmarbeiten bei der Schnittstelle Klemmdose und die Adressierung der Leuchten erfolgen durch den Nachunternehmer Elektro oder GLT.
+
+Technische Daten:
+Lichtstrom je Fokusstrahler : ca. 553 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 2800 K
+Farbwiedergabe: CRI > 95
+Lichtausbeute: 56 lm/W
+Leistungsaufnahme je Fokusstrahler : ca. 10 W
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 22(gefordert gem. EN 12464-1)
+HACCP zertifiziert
+Oberfläche Sichtseite: wie breitstrahlende Einzelreflektorleuchten
+flächenbündiger Einbau in Deckensystem
+Schutzart: IP54
+Einzelmodulbreite: 200 mm
+Einzelmodullänge Fokusstrahler: 250 mm
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HB-HCL-FL
+
+Falls ein abweichendes Fabrikat angeboten wird, ist mit dem Angebot eine technische Bemusterung einzureichen.
+
+komplett liefern und montieren
+
+

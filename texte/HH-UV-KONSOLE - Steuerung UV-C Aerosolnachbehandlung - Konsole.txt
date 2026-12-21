@@ -1,0 +1,22 @@
+Capture Ray™ UV-C Steuerung - Konsole
+
+Jeder UV-Haubenabschnitt ist mit einem sofort betriebsbereiten UV-Modul ausgestattet, das sich hinter dem Lampengehäuse befindet und leicht über eine Klappe zugänglich ist. Jedes UV-Modul ist an die UV-Steuerkonsole angeschlossen, die in einem der Haubenabschnitte integriert ist. An der Steuerkonsole werden Warnmeldungen oder Störungen angezeigt, unter Angabe des betroffenen Haubenabschnitts und ggf. des betroffenen Vorschaltgeräts oder der betroffenen Lampen. Fehler- oder Warnmeldungen:
+geöffnete Tür der UV-Einheit
+ein- oder mehrere fehlende Abscheider
+Warnung: geringer Druck (oder geringe Luftmenge)
+Störung, UV-Lampen
+Überschreitung der UV-Lampennutzungsdauer
+Kommunikationsstörung
+
+Notwendige Vorleistungen (UV-C Steuerung mit Konsole)
+Folgende Leistungen sind bauseits (durch Auftraggeber) zu erbringen:
+Spannungsversorgung für die zentrale Steuereinheit und zwischen zentraler Steuereinheit und dezentrale Steuerboxen (Controller Boxen)
+Datenbusverbindung zwischen zentraler Steuereinheit und dezentrale Steuerboxen (Controller Boxen)
+Steuersignal Betriebsfreigabe Abluftventilator
+Kabelzugsarbeiten sind entsprechend der projektspezifischen Kabelliste auszuführen, welche bei Bedarf vom Auftragnehmer nach Auftragseingang erstellt wird
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-UV-KONSOLE
+
+liefern
+

@@ -1,0 +1,28 @@
+HCL LED Retrofit Bausatz für Lüftungshaube, 2 Reflektoren
+
+Retrofit-Modul "HCL On Access Hatch",  LED Einzelreflektor Lichtsystem
+
+Bestehend aus:
+LED Platinen, jeweils bestückt mit 25 hocheffizienten Mid-Power LEDs, eingebettet in Aluminiummischkammern zur optimierten Wärmeableitung. In Kombination mit einer satinierten Streuscheibe führt diese Konstruktion zu einer homogenen Durchmischung des emittierten Lichtes und einem gleichmäßigen Lichtaustritt. Dadurch sind die einzelnen LED-Lichtpunkte im Betrieb nicht mehr sichtbar und störende Reflexionen auf Oberflächen werden vermindert.
+Aluminium- und silberbedampfte Reflektoreinheiten mit einem Austrittswinkel > 80° und einem diffusen Reflexionsgrad von min. 98%, wodurch das Licht gerichtet und gelenkt wird. Durch einen Abschirmwinkel >30° gemäß DINEN 12464 wird die Blendung des Personals in dessen Gesichtsfeld wirksam reduziert. Die Kombination aus gerichtetem und diffusem Licht lässt Formen und Strukturen deutlicher und kontrastreicher erscheinen (Modelling).
+ESG-Klarglasscheiben, Lichttransmission mindestens 91 %, Brandverhalten A1 gem. EN 13501-1, fugenlos in den Grundkörper eingeklebt, wodurch die Reinigung erleichtert und eine Schutzart bis IP54 gewährleistet wird.
+Eingebauter LED-Treiber ,  230V, 50/60Hz.
+CNS-Revisionsklappe, in welcher die LED Reflektoren integriert sind, zum Einsatz in Küchenlüftungshaube, Typ Halton KVI/KVF/UVI/UVF/KVX
+
+Technische Daten:
+Lichtstrom : ca. 1718 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 4000 K
+Farbwiedergabe: CRI > 80
+Lichtausbeute: 105 lm/W
+Leistungsaufnahme: ca. 17 W
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+HACCP zertifiziert
+Schutzart: IP54
+Lichtaustrittsöffnungen: 100x100 mm
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-HCL-RF2
+
+liefern
+

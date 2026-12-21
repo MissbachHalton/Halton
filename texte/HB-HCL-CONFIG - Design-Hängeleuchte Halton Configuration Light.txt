@@ -1,0 +1,82 @@
+Design-Hängeleuchte Halton Configuration Light
+
+Nach individuellen Wünschen konfigurierbare Design-Pendelleuchte, abgestimmt hinsichtlich Reflexionsminderung auf Oberflächen. Das Beleuchtungssystem berücksichtigt psychophysiologische Aspekte wie Sehkomfort und Wohlbefinden der Mitarbeiter, visuelle Ergonomie, sowie Wirtschaftlichkeit und Betriebssicherheit.
+
+Bestehend aus:
+Individuell konfigurierbaren Leuchtenmodulen, Material gem. technischen Daten, Breite 200mm, Höhe 100mm
+Beleuchtbaren Endstücken und Verbindern aus opalem Acrylglas
+LED Platinen, jeweils bestückt mit 25 hocheffizienten Mid-Power LEDs, eingebettet in Aluminiummischkammern zur optimierten Wärmeableitung. In Kombination mit einer satinierten Streuscheibe führt diese Konstruktion zu einer homogenen Durchmischung des emittierten Lichtes und einem gleichmäßigen Lichtaustritt. Dadurch sind die einzelnen LED-Lichtpunkte im Betrieb nicht mehr sichtbar und störende Reflexionen auf Oberflächen werden vermindert.
+Aluminium- und silberbedampfte Reflektoreinheiten mit einem Austrittswinkel > 80° und einem diffusen Reflexionsgrad von min. 98%, wodurch das Licht gerichtet und gelenkt wird. Durch einen Abschirmwinkel >30° gemäß DIN EN 12464 wird die Blendung des Personals in dessen Gesichtsfeld wirksam reduziert. Die Kombination aus gerichtetem und diffusem Licht lässt Formen und Strukturen deutlicher und kontrastreicher erscheinen (Modelling).
+ESG-Klarglasscheiben, Lichttransmissionmindestens 91 %, Brandverhalten A1 gem. EN 13501-1, fugenlos in den Grundkörper eingeklebt, wodurch die Reinigung erleichtert und eine Schutzart bis IP54 gewährleistet wird.
+Eingebauter LED-Treiber, dimm- und adressierbar über DALI, 230V, 50/60Hz. Geeignet für Gleichstrombetrieb und Notlichtanwendungen.
+Interne Durchgangsverdrahtung mit 5-poligem Steckverbinder, mechanisch codiert.
+
+Schnittstelle: Durchverdrahtet auf eine Übergabe-Buchse.
+Die Anklemmarbeiten bei der Übergabe-Buchse und die Adressierung der Leuchten erfolgen durch den Nachunternehmer Elektro oder GLT.
+
+
+Konfiguration:
+Geometrische Grundform: X-Form / L-Form / U-Form / Rechteck / Oktagon / Individuell / ...
+Gesamt-Länge: XXX mm
+Gesamt-Breite: XXX mm
+Gesamt-Höhe: 100 mm
+Anzahl Leuchten-Module: XX Stk.
+Anzahl Reflektor-Einheiten je lfm. direkter Beleuchtung: XX Stk.
+Anzahl Reflektor-Einheiten gesamt direkte Beleuchtung : XX Stk.
+Anzahl Reflektor-Einheiten gesamt indirekte Beleuchtung: XX Stk.
+Anzahl Acryl-Endstücke: XX Stk.
+Anzahl Acryl-Verbinder: XX Stk.
+Ausführung Endstücke und Verbinder: Beleuchtet 4000K / Beleuchtet RGB
+
+Oberfläche:
+Aluminium, beschichtet  RAL9010  mit GSB zugelassenem Polyesterpulver, Farbschichtdicke 80µ, Materialstärke mindestens 1 mm.
+Aluminium, Werkstoff AlMg1 halbhart,  naturfarben eloxiert , E6/EV1, Materialstärke mindestens 1 mm.
+Chromnickelstahl, Werkstoff Nr. 1.4301, einseitig im Duplo-Verfahrenbehandelt (mit 320er Korn geschliffen und gebürstet), beschichtet  RAL nach Kundenwunsch  mit GSB zugelassenem Polyesterpulver, Farbschichtdicke 80µ, Materialstärke mindestens1 mm.
+Chromnickelstahl, Werkstoff Nr. 1.4301, einseitig im Duplo-Verfahren behandelt (mit 320er Korn geschliffen und gebürstet),Materialstärke mindestens 1 mm.
+
+Technische Daten 4000K:
+Lichtstrom je Reflektoreinheit : ca. 846 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 4000 Kelvin
+Farbwiedergabe: CRI > 80
+Lichtausbeute: 105 lm/W
+Leistungsaufnahme je Reflektoreinheit : ca. 8 W
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+Einzelmodulbreite: 200 mm
+Einzelmodulhöhe: 100 mm
+Lichtaustrittsöffnungen: 100x100 mm
+
+Technische Daten 3000K:
+Lichtstrom je Reflektoreinheit : ca. 787 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 3000 Kelvin
+Farbwiedergabe: CRI > 80
+Lichtausbeute: 98 lm/W
+Leistungsaufnahme je Reflektoreinheit : ca. 8 W
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+Einzelmodulbreite: 200 mm
+Einzelmodulhöhe: 100 mm
+Lichtaustrittsöffnungen: 100x100 mm
+
+Technische Daten TW:
+Lichtstrom je Reflektoreinheit : ca. 706 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 2200 - 6500 Kelvin
+Farbwiedergabe: CRI > 80
+Lichtausbeute: 88 lm/W
+Leistungsaufnahme je Reflektoreinheit : ca. 8 W
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+Einzelmodulbreite: 200 mm
+Einzelmodulhöhe: 100 mm
+Lichtaustrittsöffnungen: 100x100 mm
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HB-HCL-CONFIG
+
+Falls ein abweichendes Fabrikat angeboten wird, ist mit dem Angebot eine technische Bemusterung einzureichen.
+
+Nur liefern
+

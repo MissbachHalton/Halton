@@ -1,0 +1,54 @@
+Umluftbox für Lüftungshaube 700 m³/h
+
+bestehend aus:
+
+f3 Gehäuse  in dichtgeschweißter, robuster und verwindungsfreier Ausführung aus Chromnickelstahl, Werkstoff Nr. 1.4301, 1,5 mm stark, einseitig mit 320er Korn geschliffen, Schweißnähte sind nachbehandelt und der Geräteansicht angepaßt. Zur Wartung ist eine Revisionstüre an der links- oder rechtsseitigen Bedienseite mit Verschlüssen und einstellbaren Scharnieren angebracht.
+
+EC-Radialventilator  mit höchstem Wirkungsgrad
+Elektrische Daten 200-240V 50/60Hz Ped 170 W
+Schutzart: IP54
+Motorschutz: integriertes aktives Temperaturmanagement
+Laufrad aus Hochleistungs-Verbundwerkstoff
+Rotor: Stahl, Rotor 2-Schicht Lackierung
+Konformität: ErP 2015, CE
+Wirkungsgrad \lang1032\'e7statA: 57,0 %
+Effizienzgrad: Nist = 75,6 / Nsoll = 62*
+Anzahl je Umluftbox: 1 Stück Radialventilator
+
+Aktivkohlefilter  mit integriertem Vorfilter
+Einweg-Kassette mit plissiertem Aktivkohle-Medium und integriertem Vorfilter zur Geruchsfiltration der Abluft mit niedrigem Druckverlust.
+
+HEPA-Filter
+Schwebstofffilter E11, geprüft nach EN1822, tiefe Anfangsdruckverluste aufgrund optimierter Strömungsverhältnisse
+
+Thermografieüberwachungs-Sensor (Infrarot)
+Speziell für diesen Anwendungsfall entwickelte Thermografiesensoren ermöglichen die Detektierung der Gerätenutzung in Echtzeit. Die Sensoren sind Matrix-Sensoren und die überwachten Bereiche können vor Ort an die Gerätesituation individuell angepasst werden.
+
+f3\li142 GOT Display
+regelt automatisiert die benötigte Ventilatorleistung in Abhängigkeit von der Filterbeladung sowie vom tatsächlichen Kochbetrieb.
+Bestehend aus PLC- basiertem Master- Controller und systemspezifischen, modularen Controllern, welche sich je nach installiertem System unterscheiden oder ergänzen können. Interne Buskommunikation via RS485. 
+Ein 4,3"  LCD Touch- Display
+ermöglicht die lokale Interaktion mit den integrierten Systemen. Es beinhaltet verschiedene Anzeige- und Zugriffsmöglichkeiten. Das Display ermöglicht einen Überblick über die Anlagen und auftretende Fehlermeldungen für den Endkunden. Autorisierte Servicetechniker können detaillierte Informationen und Zustände der Systeme abfragen und spezifische Parameter verändern.
+
+Optional (gegen Mehrpreis) können mit Hilfe eines integrierten 4G und LAN Gateway relevante Zustandsdaten des Systems mittels MQTT- Protokolls verschlüsselt auf eine Cloud- basierte Plattform übertragen werden.
+Diese Plattform kann über das Connect Web Portal erreicht werden und ermöglicht eine Fernüberwachung der Filterverschmutzung, Troubleshooting und Live- Support
+
+Revisionsschalter
+
+In Abhängigkeit von der Art und Intensitätdes Kochbetriebes sind die enthaltenen Filter regelmäßig, spätestens jedoch nach einem Jahr Betriebszeit, zu erneuern.
+
+Technische Daten:
+
+Gehäuse
+Länge: ca. 1.200 mm
+Breite: ca. 400 mm
+Höhe: ca. 350 mm
+
+Maximale Luftmenge: 700 m³/h
+Leistungsaufnahme: ca. 250 W
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-UB07
+
+komplett liefern und montieren
+

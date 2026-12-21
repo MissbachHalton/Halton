@@ -1,0 +1,85 @@
+Küchenlüftungshaube mit CJ, UV-C und HCL
+
+Küchenlüftungshaube mit Capture Jet™-Technologie zur energieeffizienten Erfassung von Kochwrasen in gewerblichen Küchen,  integrierter UV-C Aerosolnachbehandlung, integrierter HCL LED Beleuchtung, zertifiziert nach den HACCP-Richtlinien,  bestehend aus:
+
+Dimensionierung
+Die Festlegung der Luftmenge sowie der Haubenabmessungen erfolgt gem. EN 16282-1 oder VDI 2052. Die Dimensionierung der Abluftanschluss-Stutzen erfolgt gem. EN 16282-2.
+
+Gehäuse
+Die Küchenlüftungshaube besteht aus mindestens 1 mm starkem, gebürstetem Chromnickelstahl, Werkstoff-Nr. 1.4307 (AISI 304L). Die unteren Schweißnähte sind durchgehend flüssigkeitsdicht und verhindern so ein Tropfen von Kondensatund erhöhen Robustheit, Reinigungsfähigkeit und optisches Erscheinungsbild. Sämtliche sichtbaren Schweißnähte sind dem Schliffbild angepasst. Die Haubenstirnseiten werden doppelwandig ausgeführt, um das Kondensationsrisiko zu verringern. Küchenseitig nicht sichtbare Elemente der Haube (Anschluss-Ebene) werden teilweise aus verzinktem Stahlblech mind. 1,0mmausgeführt.
+
+Aerosolabscheider
+Die Aerosolabscheider, Typ TWIN-FC, bestehen aus Chromnickelstahl,  Werkstoff-Nr. 1.4301 (AISI 304), hochglanzpoliert. Sie  wurden auf Flammendurchschlag getestet und entsprechen den Anforderungen der EN 16282-6, Bauart F-1.
+TWIN-FC-Abscheider zeichnen sich durch eine vierstufige Lamellenanordnung aus. Die Einzellamellen sind mit parallelen, geraden Schenkelansätzen und in allen vier Ebenen mit einem durchgehenden Radius ausgeführt.   Diese Bauform erzeugt eine Wirbelkammer wie sie zur effizienten Abscheidung von festen oder flüssigen Partikeln aus der belasteten Küchenabluft erforderlich ist.
+Das geringe Gesamtgewicht von max. 5,5 kg (TWIN-FC500x500) ermöglicht eine einfache Handhabung. Zudem befinden sich auf der 1. Lamellenebene zwei CNS-Haltegriffe. Der Abscheider kann werkzeuglos mittig geteilt werden, wodurch eine effiziente und kontrollierbare Reinigung -  auch des innenliegenden Bereiches des Abscheiders -  möglich ist. Die Reinigung der Elemente kann in handelsüblichen Spülmaschinenvorgenommen werden.
+Der Abscheidegrad des TWIN-FC-Abscheiders wurde gemäß Prüfvorgaben VDI 2052 getestet und liegt ab einer Partikelgröße von 5 µm bei 100 %. Ein entsprechendes Prüfprotokoll ist auf Verlangen vorzuweisen.
+
+Zweite Filterstufe   für Hauben mit UV-C
+Drahtgestrick-Filter aus Chromnickelstahl verbessernals zweite Filterstufe die mechanische Fettabscheidung und erhöhen somit auch die Effektivität der UV-C Aerosolnachbehandlung. Die zusätzliche Filterstufe bewirkt, dass die vorgereinigte Abluft in einheitlicher Luftgeschwindigkeit an den UV-C Strahlern vorbeigeführt wird, was zu einer verlässlichen und gleichmäßigen Funktion der UV-C Aerosolnachbehandlung beiträgt. Durch das geringe Gewicht und die dünne Bauform können diese Filter einfach und werkzeuglos aus der Konstruktion entnommen werden.
+
+Abluftstutzen
+An der Oberseite des Abluftgehäuses werden entsprechend der ermittelten Luftmenge in erforderlicher Anzahl und Größe Abluftstutzen angebracht. Die Höhe der Abluftstutzen beträgt 40mm. Jeder Abluftstutzen ist luftdicht ausgeführt und mit einer Vorrichtung zur werkzeuglosen Luftmengenfeineinstellung ausgerüstet.
+
+Stützstrahltechnologie
+Das Capture Jet™- Stützstrahlverfahren ermöglicht aufgrund der höheren Erfassungseffizienz (testiert nach ASTM 1704) eine Luftmengenreduzierung im Vergleich zu einer herkömmlichen Ablufthaube um bis zu 25%.
+Die verbesserte Erfassungseffizienz ist von einem unabhängigen Prüfinstitut zu bestätigen. Eine Wertung des Angebotes kann nur erfolgen, wenn diese Testierung/Zertifizierung zusammen mit
+dem Angebot eingereicht wird.
+
+Prüfinstitut: .......................................................................
+
+Testierung Nr. ...................................................................
+
+Die Anordnung der Capture-Jet-Komponenten erfolgt an den Stirnseiten und je nach Haubenausführung an einer oder beiden Längsseiten.   Zweireihige, vertikal und horizontal ausgerichtete, Luftstrahlen sorgen für die Ausbildung der Stützstrahlen. Die patentierte Tiefziehform der inneren Düsenreihe führt zu einem waagrechten Stützstrahl, der die Lenkung des Wrasens (Luftlenkdüsen) hin zur Ablufterfassungseinrichtung unterstützt. Die vertikalen Luftschleierdüsen bewirken eine Vergrößerung des Stauraums und tragen somit ebenfalls zur Verbesserung der Ablufterfassung bei.
+Die Capture Jet™-Strömungsgeschwindigkeit beträgt an den Düsen mindestens 8 - 10 m/s.
+Die luftführenden Capture Jet™-Komponenten sind an den an die Abluftkammerangrenzenden Flächen wärmeisoliert, um Kondensation zu vermeiden. Diese Isolierung besteht aus einem geschlossenzelligen Zellkautschuk.
+
+Stützlüfter für Stützstrahltechnologie
+Die Küchenlüftungshaube wird mit Capture Jet™-Gebläse geliefert, das den erforderlichen statischen Druck erzeugt. Ein in die Lüftungshaube integrierter Druckschalter stellt sicher, dass der Capture Jet Lüfter nur aktiv ist, wenn der Abluftventilator in Betrieb ist. Die Drehzahl des Gebläsesist stufenlos von außen einstellbar. \kerning2 Der Stützlüfter ist durch den auftraggeberseitigen Nachunternehmer Lüftung mittels einer DN160 Rohrverbindung fix an das Zuluftkanalnetz anzuschließen.\kerning0
+
+TAB-Anschlüsse und Luftstromausgleich
+Der Abluft-Volumenstrom sowie der Volumenstrom des Capture Jet™-Balkens kann über die integrierten TAB™-Messbuchsen ermittelt werden. Die Anschlussstutzen für die Abluft werden inklusive Dichtung und Reguliereinrichtungen zur Feineinstellung geliefert. Der Abgleich des Lüftungskanalnetzes ist durch den auftraggeberseitigen Nachunternehmer Lüftung durchzuführen.
+
+Capture Ray™ UV-C Aerosolnachbehandlung
+UV-Anlage zur Abluftnachbehandlung gem. EN16282-8 zur Reduktion von organischen, fetthaltigen und geruchstragenden Partikeln in Aerosol- bzw. Aerosolatform in der Küchenabluft.
+Die Wirkung beruht auf der kurzwelligen UV-C Strahlung im Bereich von 254 nm, sowie auf der Reaktion des Ozons mit organischen Partikeln, das bei 185 nm in Verbindung mit dem Luftsauerstoff entsteht.
+Das System besteht aus Edelstahl-Kassetten mit UV-C-Strahlern, die direkt hinter den mechanischen Doppelabscheidern in den Abluftanschlusskasten integriert sind. Die Anzahl und Größe der UV-C-Strahler wird in Abhängigkeit des Kochprozesses sowie der verwendeten Kücheneinrichtung errechnet.
+
+Capture Ray™ UV-C 5-stufiges Sicherheitssystem
+Ein fünfstufiges Sicherheitssystem schützt vor Ozon und UV Strahlung, gem. EN 16282-8:
+Einzelfilterabsicherung : Sämtliche, aus den Abluftbalken herausnehmbaren Aerosolabscheider oder Abblendpaneele sind mittels Reedschaltern und Magnetkontakten einzeln überwacht, wodurch bei Entnahme eines Aerosolabscheiders oder Abblendpaneels die Spannungsversorgung der UV-C Strahler unterbrochen wird. Das Wiedereinschalten der Anlage ist nur im voll bestückten Zustand möglich.
+Absicherung der Revisionstür : Die Tür der UV-Einheit wird ebenfalls mittels Reedschaltern und Magnetkontakten überwacht, wodurch bei\'d6ffnung der Tür die Spannungsversorgung der UV-C Strahler unterbrochen wird.
+Differenzdruckschalter : Dadurch wird sichergestellt, dass die UV-C Strahler nur bei ausreichend Unterdruck aktiviert und das entstehende Ozon abgesaugt werden.
+Steuerungstechnische Verbindung mit der Abluftanlage:  Dadurch wird das UV-C System nur bei laufendem Abluftventilator aktiviert.
+Blickdichte Konstruktion:  Der Einbau von Aerosolabscheidern und Abblendpaneelen in dieAbluftgehäuse erfolgt nahezu spaltfrei, wodurch eine ausreichende Abschirmung der UV-C-Strahlung sichergestellt wird und die effektive Bestrahlungsstärke im Abstand von 10cm unterhalbder Abscheider unter 0,5mW/m² liegt.
+
+LED Beleuchtung
+Die Lüftungshaube ist mit dem Halton Culinary Light LED-Lichtsystem ausgestattet, das speziell für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt auf die Reflexionsminderung in Verbindung mit Edelstahloberflächen, entwickelt wurde.
+Halton Culinary Light berücksichtigt speziell psycho-physiologische Aspekte wie Sehkomfort und Wohlbefinden sowie visuelle Ergonomie als auch Wirtschaftlichkeit und Betriebssicherheit. Gemäß DIN EN 12464 wird durch die spezielle Konstruktion der Reflektoren mit einem Abschirmwinkel von 35° die Blendung des Personals in dessen Gesichtsfeld vermieden (UGR < 19). Das Licht wird durch die Reflektoren gerichtet und tritt durch die speziell abgestimmte Streuscheibe homogen und leicht diffus aus. Die Kombination dieser beiden Effekte lässt Form und Struktur von Gegenständen deutlicher und kontrastreicher erscheinen (Modelling).
+Der Einsatz von hocheffizienten, neutralweißen LED‘ s mit einer Lichtfarbe von 4.000K bei gleichzeitiger hoher Farbwiedergabe Ra >80 sorgt für eine unverfälschte Wahrnehmung der betrachteten Gegenstände und Speisen.
+Die hocheffizienten LED‘ s führen zu Energieeinsparungen von bis zu 60% im Vergleich zu herkömmlichen Leuchtstoffröhren.
+Die SELV-konform betriebenen LED-Platinen sind in eine Aluminiummischkammer eingebettet, wodurch eine ausgezeichnete Wärmeableitung erreicht wird. Eine zusätzliche, satinierte Streuscheibe führt zu einer homogenen Durchmischung des emittierten Lichtes.
+Fugenlos in den Edelstahlgrundkörper eingeklebteESG-Glasscheiben ermöglichen einfache Reinigung sowie Spritzwasserschutz von mindestens IP 65. 
+Diese Gesamtkonstruktion erlaubt eine einfache und hygienische Reinigung.
+Mit eingebautem Vorschaltgerät, dimm- und adressierbar über DALI-Bus, 230 V, 50/60 Hz. Geeignet für Gleichstrombetrieb.
+Der Hersteller kann ein beleuchtetes Firmenlogo (ca. 110 x 30mm) im Sichtbereich der Lüftungshaube positionieren.
+
+Technische Daten
+Haubenlänge: mm
+Haubentiefe: mm
+Haubenhöhe: 400 mm
+Länge Stützstrahl: mm
+Abluftmenge: m³/h
+Zuluftmenge Stützstrahl: m³/h
+Abscheidergröße: 500 x 350 x 40 mm
+Abscheideranzahl:  Stk.
+Schutzart Beleuchtung: IP65
+Typ UV-C Kassetten: US4 / UL4 / US6 / UL6
+Anzahl UV-C Kassetten:  Stk.
+Leistung UV-C Anlage: 164 W / 292 W / 246 W / 438 W
+Druckverlust Abluft: ca. 120-130 Pa
+Vordruck Stützlüfter: ca. 25 Pa
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-UVI4-HCL
+
+liefern
+

@@ -1,0 +1,42 @@
+IoT Control Platform in Verbindung mit GOT Display
+
+Ist eine zentrale Steuerungsplattform, um auf Technologien und Systeme des Küchenlüftungstechnikherstellers zuzugreifen und diese zu verwalten. Folgende Komponenten und Funktionen sind enthalten:
+
+Zentrale Steuereinheit
+Bestehend aus PLC- basiertem Master- Controller und systemspezifischen, modularen Controllern, welche sich je nach installiertem System unterscheiden oder ergänzen können. Entweder in einem separaten Steuerschrank oder in den einzelnen, zu steuernden Bauteilen integriert. Interne Buskommunikation via RS485. Die Einheit wird im Schaltschrank integriert.
+4,3"  LCD Touch- Display
+ermöglicht die lokale Interaktion mit den integrierten Systemen UV Abluftnachbehandlung und UV On Demand als optionale, bedarfsorientierte Steuerungsmöglichkeit der UV-Anlage. Es beinhaltet verschiedene Anzeige- und Zugriffsmöglichkeiten. Das Display ermöglicht einen Überblick über die Anlagen und auftretende Fehlermeldungen für den Endkunden. Autorisierte Servicetechniker können detaillierte Informationen und Zustände der Systeme abfragen und spezifische Parameter verändern.
+
+Kommunikationsschnittstellen
+\fi-284 -   Integriertes 4G und LAN Gateway, mit optimiertem Datentransfer zur Reduzierung des Datenvolumens
+-  Lokale USB-Schnittstelle, bietet autorisierten Servicetechnikern vollumfänglichen Zugriff auf die ControlPlattform
+-  VPN Verbindung für Fernzugriff und Fernwartung für autorisierte Servicetechniker
+
+Connect Web Portal
+Das integrierte 4G und LAN Gateway überträgt relevante Zustandsdaten des Systems mittels MQTT- Protokolls verschlüsselt auf eine Cloud- basierte Plattform.
+
+Das Connect Web Portal bietet folgende Funktionen:
+\fi-284 -  Detaillierte Auswertung und Visualisierung der einzelnen Systemzustände
+-  Echtzeitalarme sowie Alarmhistorie
+-  Automatische Email- Benachrichtigung bei Alarmen
+-  Analysediagramme der einzelnen Systeme, welche kundenspezifisch angepasst werden können
+-  Automatisierte, kundenspezifische Reporterstellung zur detaillierten Systemanalyse und Optimierung
+-  Troubleshooting und Live- Support
+
+\li142 Die Funktionen des Connect Web Portal stehen für 2 Jahre ab dem Datum der Abnahme kostenlos zur Verfügung. Im Anschluss können diese Funktionen im Rahmen eines Service-Vertrages weiterhin genutzt werden.
+Folgende Leistungen sind bauseits (durch Auftraggeber) zu erbringen:
+Spannungsversorgung der Steuerung
+Datenaustausch mit MSR - Lüftungsfreigabe
+(Betriebsmeldung Abluftgerät EIN)
+Datenaustausch mit MSR / GLT - Sammelstörmeldung
+(Störmeldung wird seitens Auftragnehmer zur Verfügung gestellt)
+Zurverfügungstellung eines lokalen Internetzuganges
+(via Netzwerkkabel)
+
+Fabrikat: Halton Foodservice GmbH oder gleichwertig
+Typ: HZ-CONNECT-GOT oder gleichwertig
+
+komplett liefern und montieren
+
+
+

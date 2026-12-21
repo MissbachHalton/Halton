@@ -1,0 +1,32 @@
+Indoor Environment Quality (IEQ) Sensor
+
+Der Raumqualitäts-Sensor ermöglicht die Überwachung und Kontrolle der thermischen Behaglichkeit sowie der Raumluftqualität.
+
+Folgende Parameter, die charakteristisch für Behaglichkeit und eine mögliche Schadstoffsituation sind, werden vom Raumqualitäts-Sensor gemessen:
+
+f3 Lufttemperatur :  0 bis 50 °C
+Luftfeuchte relativ: 0 bis 100 %
+Luftfeuchte absolut: g/m³
+Luftdruck: 0 bis 1.638 mbar
+Flüchtige organische Verbindungen VOCs: 0 bis 65.535 µg/m³
+Kohlendioxid CO2: 0 bis 5.000 ppm
+OzonO3: 20 bis 500 ppb
+Feinstaub-Partikel (PM1 / PM2,5 / PM10): 0 bis 1.000 µg/m³
+Schalldruckpegel: 0 bis 120 dB(A)
+Beleuchtungsstärke: 0 bis 30.000 lux
+Lichtfarbe: 600 bis 10.000 K
+
+Der Sensor ist werkseitig kalibriert und wartungsfrei.
+
+Technische Daten:
+f3 Spannungsversorgung: 24V DC
+Schnittstelle: Modbus RTU
+Einbau: In Unterputzdose d68mm (Optional Aufputz-Adapter erhältlich)
+Schutzart: IP30
+Farbe: Weiß
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HZ-IEQ
+
+Nur liefern
+

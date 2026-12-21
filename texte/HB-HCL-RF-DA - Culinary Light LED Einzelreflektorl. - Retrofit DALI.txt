@@ -1,0 +1,42 @@
+Halton Culinary Light -  LED basierendes Beleuchtungssystem mit integrierter  DALI Schnittstelle, modular aufgebaut aus Einzelreflektorstrahlern, als Nachrüstlösung für bestehende Küchenlüftungsdecken (Retrofit).
+Culinary Light LED Einzelreflektorleuchten
+LED Lichtsystem speziell entwickelt für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt auf die Reflexionsminderung in Verbindung mit Edelstahloberflächen.
+Halton Culinary Light berücksichtigt speziell psycho- physiologische Aspekte wie Sehkomfort und Wohlbefinden sowie visuelle Ergonomie als auch Wirtschaftlichkeit und Betriebssicherheit
+In den Bereichen der Sehaufgabe wird aufgrund der Anordnung der Leuchten eine gleichmäßige Beleuchtungsstärke von 500 lx bis zu750 lx gewährleistet. 
+
+Gemäß DIN EN 12464 wird durch die spezielle Konstruktion der Reflektoren mit einem Abschirmwinkel von 30° die Blendung des Personals in dessen Gesichtsfeld vermieden. Das Licht wird durch die Reflektoren gerichtet und tritt durch die speziell abgestimmte Streuscheibe leicht diffus aus. Die Kombination dieser beiden Effekte lässt Form und Struktur von Gegenständen deutlicher und kontrastreicher erscheinen (Modelling).
+Der Einsatz von hocheffizienten, neutralweißen LED‘ s mit einer Lichtfarbe von 4.000K bei gleichzeitiger hoher Farbwiedergabe R a  >80 sorgt für eine unverfälschte Wahrnehmung der betrachteten Gegenstände und Speisen. 
+Die hocheffizienten LED‘ s führen zu Energieeinsparungen von bis zu 60% im Vergleich zu herkömmlichen Leuchtstoffröhren.
+LED-Reflektorleuchte, bestehend aus pulverbeschichtetem Aluminiumgrundkörper in RAL 9010 reinweiß sowiebis zu 6 Stück Einzelreflektormodulen bestückt mit Mid-Power-LED's (Lichtfarbe 4000K, Ra>80) für höchste Effizienz und gleichmäßigen Lichtaustritt. Die SELV-konform betriebenen LED-Platinen sind in eine Aluminiummischkammer eingebettet, wodurch eine ausgezeichnete Wärmeableitung erreicht wird. Eine zusätzliche, satinierte Streuscheibe führt zu einer homogenen Durchmischung des emittierten Lichtes. 
+Fugenlos in den Aluminiumgrundkörper eingeklebte ESG-Glasscheiben ermöglichen einfache Reinigung sowie Spritzwasserschutz bis IP 54. Die Leuchtenträgerkonstruktion ist modular aufgebaut.
+Als Verbindungselemente dienen spezielle, ohne Werkzeug demontierbare, Kunststoff- oder Aluminium-halter
+Diese Gesamtkonstruktion erlaubt eine einfache und hygienische Reinigung der Leuchtenuntersicht.
+Jede Leuchte ist mit 5-poligen Steckverbindern mit mechanischer Codierung und einer internen Durchgangsverdrahtung ausgeführt.
+Mit eingebautem Vorschaltgerät, dimm- und adressierbar über DALI-Bus, 230 V, 50/60 Hz. Geeignet für Gleichstrombetrieb.
+Optik: Lichtauslassbildquadratisch 100 x 100 mm mit dazwischenliegenden Blindelementen.
+
+Schnittstelle: Durchverdrahtet auf Klemmdose pro Lichtband
+Die Adressierung der Leuchten erfolgt durch den Nachunternehmer Elektro oder GLT.
+Leistungsmerkmale Basic Light:
+Hohe Beleuchtungsstärke: 500 -  750lux
+Dimmbare  Beleuchtungsstärke: 0-100%
+DALI fähig
+Hohe Lebensdauer: ca. 50.000 h entspricht ca. 15 -  20 Jahre in Abhängigkeit von der Nutzung
+Lichtfarbe: 4000K
+Farbwiedergabe Ra >80
+Leuchtenlichtstrom: 105lm/W
+Schutzart IP 54
+Leistungsaufnahme: je nach Modulgröße
+Reinigungsfreundlich durch flächenbündigen Einbau
+UGR < 17  (gefordert < 22 gem. EN 12464-1)
+
+Anz. der integrierten Einzel-Reflektorstrahler 100 x 100 mm: 
+bis zu 6 Stück pro Leuchte
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HB-HCL-RF-DA
+
+Falls ein abweichendes Fabrikat angeboten wird, ist mit dem Angebot eine technische Bemusterung einzureichen.
+
+komplett liefern und montieren
+

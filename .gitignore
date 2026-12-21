@@ -1,0 +1,13 @@
+.DS_Store
+
+# Alles standardmäßig ignorieren - dieses Repo enthält bewusst nur das
+# Auslegungstool, nicht die übrigen (teils privaten/internen) Dateien im
+# selben Ordner. Einzelne Dateien/Ordner werden unten gezielt wieder
+# freigegeben.
+/*
+
+!.gitignore
+!README.md
+!copilot.md
+!Auslegungstool.html
+!texte/

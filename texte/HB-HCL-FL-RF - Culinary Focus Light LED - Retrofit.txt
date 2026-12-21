@@ -1,0 +1,40 @@
+Halton Culinary Focus Light -  LED basierendes Beleuchtungssystem mit integrierter DALI Schnittstelle modular aufgebaut, als Nachrüstlösung für bestehende Küchenlüftungsdecken (Retrofit).
+Halton Culinary Focus Light LED Einzelreflektoren
+LED Lichtsystem speziell entwickelt für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt auf die Reflexionsminderung in Verbindung mit Edelstahloberflächen.
+Halton Culinary Light berücksichtigt speziell psycho- physiologische Aspekte wie Sehkomfort und Wohlbefinden sowie visuelle Ergonomie als auch Wirtschaftlichkeit und Betriebssicherheit
+In den Bereichen der Sehaufgabe wird aufgrund der Anordnung der Leuchten eine gleichmäßige Beleuchtungsstärke von 500 lx bis zu750 lx gewährleistet. 
+In Bereichen mit hohen Anforderungen an die Sehaufgabe (z. B. Kochblock, Qualitätskontrolle, reiner Bereich der Spülküche) werden durch den Einsatz von Halton Focus Light zusätzliche Farbkontraste geschaffen und es kann eine Erhöhung der Beleuchtungsstärke auf bis zu 1200lx erzielt werden. Focus light ist um 360° schwenkbar und somit individuell einstellbar - Lichtaustrittswinkel +/-15°.
+Durch die Integration des verstellbaren Halton Focus Light wird der Anteil der gerichteten Strahlung auf der Arbeitsfläche erhöht, wodurch die Wahrnehmung und Plastizität verstärkt wird. Die Farbwiedergabe wird durch den Einsatz der Focus Light Lichtfarbe 2800K bei Ra >95 nochmals verbessert.
+Fugenlos in den Aluminiumgrundkörper eingeklebte ESG-Glasscheiben ermöglichen einfache Reinigung sowie Spritzwasserschutz bis IP 54. Die Leuchtenträgerkonstruktion ist modular aufgebaut.
+Als Verbindungselemente dienen spezielle, ohne Werkzeug demontierbare, Kunststoff- oder Aluminium-halter.
+Diese Gesamtkonstruktion erlaubt eine einfache und hygienische Reinigung der Leuchtenuntersicht.
+Jede Leuchte ist mit 5-poligen Steckverbindern mit mechanischer Codierung und einer internen Durchgangsverdrahtung ausgeführt.
+Mit eingebautem Vorschaltgerät, dimm- und adressierbar über DALI-Bus, 230 V, 50/60 Hz. Geeignet für Gleichstrombetrieb.
+Optik: Lichtauslassbild quadratisch 100 x 100 mm 
+Schnittstelle: Durchverdrahtet auf Klemmdoseje Lichtband
+Die Anklemmarbeiten bei der Schnittstelle Klemmdose und die Adressierung der Leuchten erfolgen durch den Nachunternehmer Elektro oder GLT.
+
+Leistungsmerkmale Focus Light:
+Hohe Beleuchtungsstärke: 500 -  750lux
+Punktuell bei Einsatz von Focus Light: 1250lux
+Dimmbare Beleuchtungsstärke: 0-100%
+DALI fähig
+Hohe Lebensdauer: ca. 50.000h entspricht ca. 15 -  20 Jahre in Abhängigkeit von der Nutzung
+Lichtfarbe: 2800K
+Farbwiedergabe Ra >95
+Leuchtenlichtstrom: 73lm/W
+Schutzart IP 54
+Leistungsaufnahme: 10W
+Reinigungsfreundlich durch flächenbündigen Einbau
+
+\li360 Einzelmodullänge Focus Light: 289 mm
+Leuchtenleistung: 10 W
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HB-HCL-FL-RF
+
+Falls ein abweichendes Fabrikat angeboten wird, ist mit dem Angebot 
+eine technische Bemusterung einzureichen.
+
+komplett liefern und montieren
+

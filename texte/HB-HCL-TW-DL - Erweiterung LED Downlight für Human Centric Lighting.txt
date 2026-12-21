@@ -1,0 +1,18 @@
+Erweiterung LED Downlight für Human Centric Lighting
+
+Erweiterung der LED Downlights, um Human Centric Lighting zu ermöglichen.  Dadurch können neben visuellen Anforderung an die Beleuchtung auch biologische Aspekte berücksichtigt sowie das Wohlbefinden verbessert werden.
+Die einzelnen Platinen werden dafür mit LEDs mit verschiedenen Farbtemperaturen bestückt.
+Ebenso enthält diese Position die Aufwertung der LED Treiber zu DT8Geräten, um die spezifischen Signale der Steuerung verarbeiten zu können.
+Durch Verschaltung bzw. Mischung der einzelnen LEDs und Farbtemperaturen lassen sich mithilfe einer separaten DALI- Lichtsteuerung, welche nicht in dieser Position enthalten ist, verschiedenste Lichtszenarien einstellen. Darunter versteht sich die automatische oder manuelle \'c4nderung der Lichtstärke und der Farbtemperaturen, z.B. zur Unterstützung des natürlichen circadianen Rhythmus.
+
+Technische Daten:
+Farbtemperatur: 2200K- 6500K, CRI80
+oder
+Farbtemperatur: 2200K-6500K, CRI90
+Farbtreue: 3 SDCM
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HB-HCL-TW-BL
+
+Komplett liefern und montieren
+

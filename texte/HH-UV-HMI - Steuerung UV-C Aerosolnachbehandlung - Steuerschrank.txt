@@ -1,0 +1,22 @@
+Capture Ray™ UV-C Steuerung -  Steuerschrank mit Display
+Bestehend aus:
+Steuerschrank aus Edelstahl 1.4301, Oberfläche geschliffen, hochwertige Profildichtung an Kontaktflächen zwischen Schaltschranktür und Gehäuse, Schutzart IP65, Metall-Vorreibeverschluss, komplett wasserdicht verschweißt, Materialstärke 1,5 mm.
+Zentrale Steuereinheit, mit Master- Controller und systemspezifischen, modularen Controllern, welche sich je nach installiertem System unterscheiden oder ergänzen können. Entweder im Steuerschrank oder teilweise in den einzelnen, zu steuernden Bauteilen integriert. Interne Buskommunikation via RS485. Die Einheit wird im Schaltschrank integriert.
+7"  TFT LCD Touch- Display, ermöglicht die lokale Interaktion mit der UV Abluftnachbehandlung und beinhaltet verschiedene Anzeige- und Zugriffsmöglichkeiten. Der \'84User-Modus"  ermöglicht einen Überblick über die Anlagen und auftretende Fehlermeldungen für den Endkunden. Im \'84Administrator- Modus"  können durch autorisierte Servicetechniker detaillierte Informationen und Zustände des Systems abgefragt und spezifische Parameter verändert werden. Im Falle eines Ausfalls des Touch- Displays bleiben sämtliche Systeme voll funktionsfähig. Bei Integration in den Steuerschrank frontseitige Schutzart IP65.
+
+Das UV-Steuersystem kann an ein Gebäudemanagementsystem über MOD-Bus RTU angeschlossenwerden.
+
+Notwendige Vorleistungen
+Folgende Leistungen sind bauseits (durch Auftraggeber) zu erbringen:
+Spannungsversorgung für die zentrale Steuereinheit und zwischen zentraler Steuereinheit und dezentrale Steuerboxen (Controller Boxen)
+Datenbusverbindung zwischen zentraler Steuereinheit und dezentrale Steuerboxen (Controller Boxen)
+Steuersignal Betriebsfreigabe Abluftventilator
+Verarbeitung der Sammelstörmeldung (von Auftragnehmer als Kontakt zur Verfügung gestellt)
+Netzwerkverbindung für Fernwartung
+Kabelzugsarbeiten sind entsprechend der projektspezifischen Kabelliste auszuführen, welche bei Bedarf vom Auftragnehmer nach Auftragseingang erstellt wird
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-UV-HMI
+
+liefern
+

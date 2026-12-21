@@ -1,0 +1,45 @@
+Lichtsystem integriert in Hygiene-Bandrasterdecke
+Breitstrahlende LED Einzelreflektorleuchten
+
+entwickelt für den Einsatz in Bereichen mit erhöhten Anforderungen an die Hygiene, abgestimmt hinsichtlich Reflexionsminderung auf Edelstahloberflächen.
+
+Das Beleuchtungssystem berücksichtigt psychophysiologische Aspekte wie Sehkomfort und Wohlbefinden der Mitarbeiter, visuelle Ergonomie, sowie Wirtschaftlichkeit und Betriebssicherheit. Die flächenbündige und fugenreduzierte Integration in das Deckensystem erfüllt höchste Hygieneansprüche.
+
+Mit dem Lichtsystem ist eine gleichmäßige Ausleuchtung des Raumes nach EN 12464-1 sicherzustellen. \strike
+\strike0
+Konstruktion:
+Leuchtenkörper als Paneelleuchte flächenbündig, profillos und fugenreduziert in der Hygiendeckenkonstruktion integriert. 
+Die Befestigung erfolgt mittels Schnellverbinder und ist zum Leuchtenwechsel werkzeuglos öffenbar.
+
+Bestehend aus:
+LED Platinen, jeweils bestückt mit 25 hocheffizienten Mid-Power LEDs, eingebettet in Aluminiummischkammern zur optimierten Wärmeableitung. In Kombination mit einer satinierten Streuscheibe führt diese Konstruktion zu einer homogenen Durchmischung des emittierten Lichtes und einem gleichmäßigen Lichtaustritt. Dadurch sind die einzelnen LED-Lichtpunkte im Betrieb nicht mehr sichtbar und störende Reflexionen auf Oberflächen werden vermindert.
+Aluminium- und silberbedampfte Reflektoreinheiten mit einem Austrittswinkel > 80° und einem diffusen Reflexionsgrad von min. 98%, wodurch das Licht gerichtet und gelenkt wird. Durch einen Abschirmwinkel >30° gemäß DIN EN 12464 wird die Blendung des Personals in dessen Gesichtsfeld wirksam reduziert. Die Kombination aus gerichtetem und diffusem Licht lässt Formen und Strukturen deutlicher und kontrastreicher erscheinen (Modelling).
+ESG-Klarglasscheiben, Lichttransmission mindestens 91 %, Brandverhalten A1 gem. EN 13501-1, Umlaufend gefräste Kanten ermöglichen, die ESG-Klarglasscheibe fugenlos und flächenbündig in den Grundkörper einzukleben, wodurch die Reinigung erleichtert und eine Schutzart bis IP54 gewährleistet wird.
+Eingebauter LED-Treiber, dimm- und adressierbar über DALI, 230V, 50/60Hz. Geeignet für Gleichstrombetrieb und Notlichtanwendungen.
+Durchverdrahtung des vorstehenden LED-Beleuchtungssystems auf Klemmdosen.
+
+Diese Position beinhaltet die Verkabelung der Lichtpaneele mit lösbaren 5-poligen, mechanisch codierten, Steckverbindern, um die Übergabestellen zwischen Gewerk Lüftungsdecke und Gewerk Elektro zu reduzieren. Die einzelnen Lichtpaneele werden untereinander mit Verteilungssteckern verbundenund sind dadurch intern verdrahtet. Als Liefergrenze an Gewerk Elektro wird seitens des Deckenherstellers je Deckenbereich bzw. je Leuchtenkreis eine Anschlussbuchse beigestellt. Es können maximal 20 Lichtpaneele zusammengefasst werden. Die Festlegung der Leuchtenkreise bzw. Deckenbereiche erfolgt in Abstimmung zwischen Deckenhersteller und Auftraggeber im Zuge der Werks- und Montageplanung.
+
+lvlcontDie Adressierung der Leuchten erfolgt durch den Nachunternehmer Elektro oder GLT.
+
+Technische Daten:
+Mittlere Beleuchtungsstärke im Bereich der Sehaufgabe: ca.  500 Lux
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 4000 K (wahlweise auch 3000 K verfügbar)
+Farbwiedergabe: CRI > 80
+L ichausbeute: 105 lm/W
+Leistungsaufnahme je Reflektoreinheit : ca. 8 W
+max. 8 Reflektoreinheiten je Lichtpaneel 
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+HACCP zertifiziert
+Oberfläche Sichtseite: Aluminium, Stärke 1 mm, naturfarben eloxiert
+f lächenbündiger Einbau
+Schutzart: IP54
+Breite Lichtpaneel: 250 mm
+Lichtaustrittsöffnungen: 100x100 mm
+Konstruktionshöhe: 105 mm
+lvlcont
+Fabrikat: Halton Foodservice GmbH
+Typ: HSC-HCL-50-840-AE
+

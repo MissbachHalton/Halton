@@ -1,0 +1,29 @@
+Pre-Piping für Löschanlage ANSUL R102
+
+Die Ansul- Restaurant-Brandschutzanlage ist eine Löschanlage, welche nach automatischer Auslösung, (eine manuelle Auslösung über Handseilzug ist ebenfalls möglich) vorher projektierte Durchflussmengen des Flüssiglöschmittels "ANSULex low pH" über ein gepresstes Rohrsystem in die Lüftungsdecke/-haube sowie deren Abluftkanalstutzen und weiters auf die Kochoberflächen sprüht. Im Brandfall erfolgt weiters eine Signalweitergabe über potentialfreie Kontakte, an, falls vorhanden, bauseitige Gebäudeleittechnik und/oder Brandmeldezentrale.
+
+Vorliegendes Angebot beinhaltet das Pre-Piping(werkseitige Vorinstallation) folgender ANSUL R102 Löschanlagen:
+Anlage 1: 00-Tank, Bereich XXX
+Anlage 2: 00-Tank, Bereich XXX
+Anlage 3: 00-Tank, Bereich XXX
+
+Die werkseitige Vorinstallation beinhaltet:
+die Verrohrung sowie Anordnung der Kanaldüsen in den Abluftstutzen 
+die Verrohrung sowieAnordnung der Balken/-Haubendüsen in der Lüftungsdecke/Ablufthaube
+Vorverrohrung Gerätedüsen, exklusive Lieferung bzw. Montage der Geräteschutzfallrohre sowie der Löschdüsen, Übergabepunkt ist die Rohrverschraubung an der Unterkante Lüftungsdecke/Ablufthaube
+
+Art und Anzahl der Strahldüsen und Detektoren inkl. Schmelzloten nach Projektierung!
+
+Bauseits muss erfolgen:
+Lieferung, Montage und Verrohrung von Automan, Handauslösung, etc.
+Lieferung und Montage der Geräteschutzdüsen inkl. Geräteschutzfallrohren
+Anschluss der im ANSUL AUTOMAN integrierten potentialfreien Kontakte. Gemäss DIN 16282-7:2017 muss damit im Brandfall die Energiezufuhr der Küchengeräte unterbrochen werden.
+Ebenfalls soll die Zuluftanlage abgeschaltet werden, die Abluftanlage jedoch weiter betrieben werden.
+Falls vorhanden kann eine Signalweitergabe an eine Brandmeldeanlage und/oder Gebäudeleittechnik erfolgen.
+
+Betreffend Abschaltung der Ab- und Zuluft-Anlage sowie für evt. notwendige Signalweiterleitungen ist auch das projektspezifische Brandschutzkonzept zu berücksichtigen.
+Fabrikat: Halton Foodservice GmbH
+Typ: FSS-ANSUL-R102-PP
+
+ab Werk
+

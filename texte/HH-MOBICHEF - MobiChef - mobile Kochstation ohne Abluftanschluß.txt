@@ -1,0 +1,49 @@
+HALTON-MobiChef -  die betriebsbereite, hocheffiziente und vollkommen autonome mobile Kochstation.  
+Show-cooking ohne Abluftanschluß .
+
+Komplett hergestellt aus Chromnickelstahl und unter Berücksichtigung der HACCP-Richtlinien. 
+
+Die integrierte und bewährte Capture-Jet-Technologieverhindert den Ausbruch von Wrasen. Die Stützstrahltechnik ist sowohl über die komplette Länge bedienerseitig integriert als auch an beiden Stirnseiten der Einheit. Diese Technologie bewirkt, daß zur effizienten Erfassung der erzeugten Wrasen deutlich weniger Luftdurchsatz erforderlich ist. Dadurch kann die Aufbereitungseinheit möglichst klein gehalten werden und ermöglicht einen geräuscharmen Betrieb.
+
+Die Capture-Jet-Technologie erlaubt einen negativen Überstand. Dies ermöglicht eine weitestgehende \'d6ffnung zum Einschub der Kochgeräte und gewährt hohe Bedienungsfreiheit.
+
+Weder Koch noch Gäste sind austretenden Kochdünsten und Küchengerüchen ausgesetzt.
+Den Gästen bleibt der Einblick in die \'84Show des Kochens"  durch eine gewölbte Vollverglasung (Sicherheitsglas) über die gesamte Länge der Einheit erhalten. Seitliche Glaselemente gewähren zusätzlichen Einblick auf Kochgut und - show.
+
+Ein zusätzlicher Luftschleier, direkt auf die gewölbte Glasscheibe gerichtet, schirmt die Innenseite der Scheibe gegen Dunst und Verunreinigungen ab. Der freie Einblick wird nicht getrübt und der Reinigungsaufwand der Glaselemente auf ein Minimum reduziert. 
+LED-Spots, angeordnet direkt über den Kochgeräten, gewährleisten die optimale Ausleuchtung der Arbeitsfläche. 
+MobiChef ist geeignet für Auftischgeräte mit geringer Leistungsaufnahme bis hin zu herkömmlichen 700 bzw. 900 mm tiefen Modulgeräten wie z. B. Friteuse, Grill, WOK etc. 
+\fi218\li142 Kernelement von MobiChef ist die hocheffiziente, vollintegrierteund kompakte Aufbereitungseinheit, die den Anschluss der Station an ein Abluftsystem überflüssig macht. Der Reinigungsprozess besteht aus 6 Stufen und wurde entwickelt, um die aus denKochgeräten freigesetzten Fett- und Dunstpartikel sowie Küchengerüche aller Art aus der Abluft zu eliminieren:
+-Eine zweistufige mechanische Vorabscheidung mittels KSA-Zyklonabscheidern (95 % Abscheidegrad für Teilchengröße 10 µm und darüber) und Feinfilter-Aerosolabscheider. 
+Mit dieser Kombination werden mittelgroße Teilchen sehr wirksam abgeschieden. Beide Abscheider können in der Spülmaschine gereinigt werden
+f1Einweg-Vorabscheider (Klasse EU5, F5). Die drei Vorabscheide-Stufen erlauben eine max. Effizienz des elektrostatischen Abscheiders, d. h. der Abscheidung von kleinen Teilchen.
+Der elektrostatische Abscheider erzeugt eine elektrostatische Aufladung der Teilchen, sodaß diese mittels eines an Platten anliegenden Magnetfelds gebunden werden können. Die elektrostatischen Abscheider sind äußerst effizient bei der Erfassung von Feinteilchen einschl. Fett- und Dampfpartikeln. Manuelle Reinigung ist möglich.
+Absolutabscheider (Effizienz > 95 % für Teilchengröße 0,3 µm). Sie dienen zur Ausfilterung ultrafeiner Teilchen.
+Ein Teil der Gerüche ist an die Fett- und Dampfteilchen gebunden und wird mit diesen entfernt. Die danach verbleibenden Gerüche werden mittels einer Kombination aus Aktivkohle und Chemikalienpellets reduziert. Wobei Aktivkohle Gase durch Adsorption entfernt, während die Pellets eine Adsorption und anschliessende chemische Reaktion bewirken (wodurch das Risiko von Desorption verringert wird)
+Nach Durchlauf aller Stufen kann die behandelte Luft wieder in den Gastraum eingeleitet werden. 
+Das integrierte Steuerungssystem mit bedienerfreundlichem Touchpanel gewährleistet einfachste Bildschirmnavigation auf 2 Ebenen:  Benutzerebene/ Wartungsebene
+Über die Kontrollplattform werden zudem gesteuert/angezeigt
+Lichtmanagement 
+Betriebszustände der Filterstufen
+Alarmgebung : Türalarm, fehlende Filterstufe, fehlender Filterkontakt, Überschreitung der Standzeiten, Lüfterstörung, ESP-Filterstörung
+Auf sich verändernde Druckverluste (durch Verschmutzung der Filter) reagiert das System automatisch mit Anpassung der Lüftergeschwindigkeit.
+3 Betriebsstufen stehen zur Auswahl.
+Zur Reinigung/Wartung sind die technischen Module über Türöffnungen leicht zugänglich. Ein spezieller Schlüssel gehört zum Lieferumfang.  Ein installiertes Sicherungssystem gewährleistet die Abschaltung des Ventilators im Fall der \'d6ffnung der Inspektions- bzw. Wartungstür.
+Freie Abstände zwischen Küchengerät und MobiChef sowohl ander Rückseite der Geräte als auch seitlich können die Funktion beeinträchtigen und sind aus diesem Grunde ebenso zu vermeiden 
+wie Abstände zwischen den Küchengeräten an sich. Einschubtische sind so vorzusehen, daß die Oberkante der Geräte 900 mm nicht überschreitet 
+MobiChef kann an beliebiger Stelle im Frontcooking-Bereich/Speisesaal aufgestellt werden und ist sofort betriebsbereit.  Ein Raumluftwechsel ist jedoch bauseits vorzusehen, speziell um Frischluft für Gäste und Betreiber zur Verfügung zu stellen und auch um eine Kontrolle der Raumtemperatur zu ermöglichen.
+Der Elektroanschluss für die Einschub-Küchengeräte ist bauseits bereitzustellen, ebenso eventuell erforderliche Tischelemente.
+Der Einsatz von gasbetriebenen Küchengeräten im MobiChef ist nicht zulässig.
+Die Bereitstellung eines mobilen Feuerlöschers, geeignet für Fettbrände, wird empfohlen.
+Hersteller: Halton
+Typ: HH-MOBICHEF
+Höhe: 1380 mm (FFB bis OK gewölbtes Schauglas)
+Länge gesamt: 1.710 mm / 2.110 mm / 2.510 mm
+Länge freierEinschub: 1.250 mm / 1.650 mm / 2.050 mm
+Tiefe gesamt: 1.130 mm / 1.230 mm / 1.330 mm
+Tiefe freier Einschub: 750 mm     /    850 mm  /   950 mm
+Beleuchtung LED: 3 -5 Spots \'e1 7 W
+Elektroanschluss: 230 VAC/50/60 Hz, 1.650 W, 7.2 A 
+(nur Betrieb MobiChef) 
+liefern
+

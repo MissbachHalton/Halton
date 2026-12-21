@@ -1,0 +1,13 @@
+HCL Retrofit LED Leuchte, ca. 850mm, 3 R, Alu elox, DALI
+
+gem. Vorbeschrieb
+
+Ausführung:
+Länge: Ca. 850 mm
+Anzahl LED Reflektoren: 3 Stück
+Oberfläche: Aluminium, Werkstoff AlMg1 halbhart, naturfarben eloxiert, E6/EV1
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+Leistung: ca. 25 W
+Lichtstrom: ca. 2.575 lm
+Lichtfarbe: 4000 K
+

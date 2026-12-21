@@ -1,0 +1,59 @@
+2-Tank-Feuerlöschanlage ANSUL R-102 RED
+Doppeltankanlage
+Geschützte Geräte: 1x Bratplatte, 2x Herd, 1x Fritteuse
+
+Die Ansul- Restaurant-Brandschutzanlage ist eine Löschanlage, welche nach automatischer Auslösung, (eine manuelle Auslösung über Handseilzug ist ebenfalls möglich) vorher projektierte Durchflussmengen des Flüssiglöschmittels "ANSULex low pH" über ein gepresstes Rohrsystem in die Lüftungsdecke/-haube sowiederen Abluftkanalstutzen und weiters auf die Kochoberflächen sprüht. Im Brandfall erfolgt weiters eine Signalweitergabe über potentialfreie Kontakte, an, falls vorhanden, bauseitige Gebäudeleittechnik und/oder Brandmeldezentrale. 
+Die Auslösung erfolgt mittels elektrischer Detektionsleitungen, welche in den Abluftbalken integriert werden. Die "ANSUL RED Restaurant Electric Detection"-Technologie ermöglicht dabei eine durchgängige Überwachung der zu schützenden Bereiche.
+
+Eine zentrale Controllereinheit überwacht bis zuzwei Löschanlagen. Mit Hilfe der Display-Einheit können bis zu acht Controllereinheiten dargestellt und gesteuert werden. Es erfolgt eine Aufzeichnung der Alarm-Historie. Wartungs- bzw. Reinigungszeiten können im Display hinterlegt werden - dadurch wird eine Fehlauslösung während der Wartung bzw. Reinigung verhindert.
+
+2-Tank System bestehend aus:
+
+Edelstahlgehäuse 420 x 600 x 190 mm
+mit abnehmbarer Abdeckung
+Anzahl: 1 Stück
+
+Edelstahlgehäuse 230 x 600 x 190 mm
+mit abnehmbarer Abdeckung
+Anzahl: 1 Stück
+
+elektrische Auslöseeinheit ANSUL AUTOMAN
+mit werkseitig eingestelltem Druckregulator.
+Inklusive 3 potentialfreien Kontakten zur Signalweitergabe an entsprechende bauseitige Einrichtungen, z.b. Gebäudeleittechnik, Brandmeldezentrale.
+Anzahl: 1 Stück
+
+Stickstofftreibgasflasche "Doppeltanktreibgasflasche"
+Anzahl: 1 Stück
+
+Flüssiglöschmitteltank gefüllt mit 11,4 l "ANSULex low pH"
+Anzahl: 2 Stück
+
+Strahldüsen und elektrische Detektorlinie
+Art und Anzahl nach Projektierung!
+
+Verrohrung zwischen Stickstofftreibgasflasche und Flüssiglöschmitteltanks mit 1/4" Kunststoffschlauch
+
+Anordnung der Kanaldüsen in den Abluftstutzen 
+Anordnung der Balken/-Haubendüsen in der Lüftungsdecke/Ablufthaube
+Anordnung der Gerätedüsen oberhalb der Kochoberfläche (Höhe variabel)
+Schutzkappen auf den Düsen schützen vor Verschmutzung.
+
+Verrohrung zwischen Flüssiglöschmitteltank und Löschdüsen erfolgt in Edelstahl 1.4301, DN 15 mm, mit den erforderlichen Fittings und Rohrhalterungen.
+
+Die elektrische Handauslösung 155 x 155 x 50 mm, eingebaut in einer Edelstahlbox 1.4301 mit Sicherungsstift, wird an einer vorgegebenen Position an der Wand befestigt.
+
+In dieser Position ausserdem enthalten:
+Fracht und Verpackung, einmaliger Entwurf der Feuerlöschanlage einschl. Anfertigung der Montagepläne sowie der Bedienungs- und Wartungsanleitung, Montage der Anlage, interne elektrische Verkabelung, (ohne Elektro-Anklemmarbeiten), einmalige Übergabe und Inbetriebnahme, An- und Abreise des Montagepersonals - jedoch ohne Abnahme durch einen Sachverständigen (ist separat anzufragen und zu beauftragen).
+
+Bauseits muss erfolgen:
+Anschluss der im ANSUL AUTOMAN integrierten potentialfreien Kontakte.
+Gemäss DIN 16282-7:2017 muss damit im Brandfall die Energiezufuhr der Küchengeräte unterbrochen werden. Ebenfalls soll die Zuluftanlage abgeschaltet werden, die Abluftanlage jedoch weiter betrieben werden.
+Falls vorhanden kann eine Signalweitergabe an eine Brandmeldeanlage und/oder Gebauedeleittechnik erfolgen.
+Spannungsversorgung der Controller- und Display-Einheit 220 VAC, 50 Hz, 270 mA
+Betreffend Abschaltung der Ab- und Zuluft-Anlage sowie für evt. notwendige Signalweiterleitungen ist auch das projektspezifische Brandschutzkonzept zu berücksichtigen.
+\kerning2 Herstellung von Wand- oder Deckendurchbrüchen, sofern für Rohrleitungsführung erforderlich.\kerning0
+Fabrikat: Halton Foodservice GmbH
+Typ: FSS-ANSUL-RED-R102-2
+
+komplett liefern und montieren
+

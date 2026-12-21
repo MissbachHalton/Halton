@@ -1,0 +1,35 @@
+IEQ Raumluftqualitäts-Sensoren
+zur Überwachung und Kontrolle der Raumluftqualität.
+
+Flüchtige organische Verbindungen sind Gase, die z. B. bei Prozessen oder von Produkten an die Umgebung abgegeben werden. Einige der Gase können miteinander reagieren und dabei Schadstoffe bilden.
+
+Das Einatmen dieser organischen Verbindungen kann Reizungen an Augen, Nase und Rachen verursachen, Atembeschwerden und Übelkeit hervorrufen und es kann zu Schäden im zentralen Nervensystem und anderen Organen kommen. Einige der Schadstoffe können auch krebserregend sein.
+
+Die in gewerblichen Küchen entstehenden Emissionen enthaltenüberwiegend flüchtige organische Verbindungen sowie Feinstaub-Partikel und belasten die Atemluft. Nanopartikel mit einer Größe < 2,5 µm sind alveolengängig und können daher zu Beeinträchtungen von Herz- und Lungenfunktion oder Asthma führen.
+
+Die Ausstattung der gewerblichen Küche mit effizienten und korrekt dimensionierten Ablufterfassungseinrichtungen sorgt für den Abtransport eines Großteils der Schadstoffe. Eine 100-%-ige Erfassung ist jedoch nicht möglich.
+
+Außergewöhnliche Kochprozesse und kleinere Koch-, Vorbereitungs- und Verarbeitungsprozesse, die außerhalb von Erfassungseinheiten stattfinden, 
+können zusätzlich zu Belastungen der Raumluft führen. Auch Reinigungsmittel hinterlassen Schadstoffe - überwiegend in Form von flüchtigen organischen Verbindungen. Reinigungsarbeiten werden zudem häufig durchgeführt, während die Lüftung auf niedriger Stufe betrieben wird. 
+
+Der IEQ Sensor ermöglicht die Überwachung der Raumluftqualität und meldet, ob deren Qualität zu- oder abnimmt. 
+
+Mindestens sechs Faktoren, die charakteristisch für Behaglichkeit und eine mögliche Schadstoffsituation sind, werden vom IEQ Sensor angezeigt:
+
+Flüchtige organische Verbindungen VOCs
+Kohlendioxid  CO 2
+Feinstaub-Partikel (PM1 / PM2,5 / PM10)
+Temperatur
+relative Luftfeuchte
+Luftdruck
+
+Der Einsatz von IEQ-Sensoren empfiehlt sich in allen Räumen, wo gekocht, gespült, gereinigt oder vorbereitet wird.
+
+Die erfassten Daten werden an ein geeignetes Display übermittelt und dort angezeigt. Aus den Ergebnissen lassen sich Schlüsse zu Folgemaßnahmen bzw. Anpassung von Systemeinstellungen ziehen.
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HZ -IEQ-SA
+
+Nur liefern
+
+

@@ -1,0 +1,22 @@
+LED-Notleuchte mit elektronischen Umschaltgerät zur bedarfsweisen Schaltung bei Netzbetrieb und automatischer Umschaltung bei Notbetrieb.
+
+Durch diese Schaltung können Leuchten der Allgemeinbeleuchtung gleichzeitig als Sicherheitsleuchte verwendet werden.
+
+Mehrkosten für projektspezifische Ausführungen und Überwachungsbausteine sind in dieser Position nicht enthalten.
+
+Elektrischer Anschluss ist bauseits auszuführen!
+
+Schutzklasse:  II
+Netzeingang:  230V AC
+Noteingang:  230V AC / 220V DC
+Schaltleistung:  250 VA
+Umschaltzeit:  < 250ms
+Umgebungstemperatur:  - 10°C bis +40°C
+
+Fabrikat: Halton Foodservice GmbH
+Typ:  HB-LED-NOT
+
+komplett liefern und montieren
+
+Mehrkosten: EUR 
+

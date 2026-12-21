@@ -1,0 +1,45 @@
+LED Einzelreflektor Lichtsystem
+Breitstrahlende Einzelreflektorleuchte
+
+entwickelt für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt hinsichtlich Reflexionsminderung auf Edelstahloberflächen. Das Beleuchtungssystem berücksichtigt psychophysiologische Aspekte wie Sehkomfort und Wohlbefinden der Mitarbeiter, visuelle Ergonomie, sowie Wirtschaftlichkeit und Betriebssicherheit. Die flächenbündige und fugenreduzierte Integration in das Deckensystem erfüllt höchste Hygieneansprüche und ist HACCP zertifiziert. Ausgeführt als durchgängiges Lichtband.
+
+Bestehend aus:
+LED Platinen, jeweils bestückt mit 25 hocheffizienten Mid-Power LEDs, eingebettet in Aluminiummischkammern zur optimierten Wärmeableitung. In Kombination mit einer satinierten Streuscheibe führt diese Konstruktion zu einer homogenen Durchmischung des emittierten Lichtes und einem gleichmäßigen Lichtaustritt. Dadurch sind die einzelnen LED-Lichtpunkte im Betrieb nicht mehr sichtbar und störende Reflexionen auf Oberflächen werden vermindert.
+Aluminium- und silberbedampfte Reflektoreinheiten mit einem Austrittswinkel > 80° und einem diffusen Reflexionsgrad von min. 98%, wodurch das Licht gerichtet und gelenkt wird. Durch einen Abschirmwinkel >30° gemäß DIN EN 12464 wird die Blendung des Personals in dessen Gesichtsfeld wirksam reduziert. Die Kombination aus gerichtetem und diffusem Licht lässt Formen und Strukturen deutlicher und kontrastreicher erscheinen (Modelling).
+ESG-Klarglasscheiben, Lichttransmission mindestens 91 %, Brandverhalten A1 gem. EN 13501-1, fugenlos in den Grundkörper eingeklebt, wodurch die Reinigung erleichtert und eine Schutzart bis IP54 gewährleistet wird.
+Eingebauter LED-Treiber, dimm- und adressierbar über DALI, 230V, 50/60Hz. Geeignet für Gleichstrombetrieb undNotlichtanwendungen.
+Interne Durchgangsverdrahtung mit 5-poligem Steckverbinder, mechanisch codiert, wodurch die Position der Leuchten in Verbindung mit den speziellen Befestigungselementen in den Lichtbändern flexibel und einfach verändert werden kann .
+
+Schnittstelle: Durchverdrahtet auf Klemmdose je Lichtband
+Die Anklemmarbeiten bei der Schnittstelle Klemmdose und die Adressierung der Leuchten erfolgen durch den Nachunternehmer Elektro oder GLT.
+
+Technische Daten:
+Lichtstrom je Reflektoreinheit : ca. 859 lm
+Lichtstromrückgang nach 50.000h: 15 %
+Lichtfarbe: 4000 K
+Farbwiedergabe: CRI > 80
+Lichtausbeute: 105 lm/W
+Leistungsaufnahme je Reflektoreinheit : ca. 8 W
+max. 4 Reflektoreinheiten je Leuchtenmodul bzw. Laufmeter Lichtband
+Dimmbar, 1-100 %, mittels DALI Schnittstelle, einzeln adressierbar
+UGR < 19(gefordert < 22 gem. EN 12464-1)
+HACCP zertifiziert
+Oberfläche Sichtseite: Edelstahl 1.4301, Stärke 1 mm,   geschliffen K320
+flächenbündiger Einbau in Deckensystem
+Schutzart: IP54
+Einzelmodulbreite: 200 mm
+Lichtaustrittsöffnungen: 100x100 mm
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HB-HCL-840-VA
+
+Falls ein abweichendes Fabrikat angeboten wird, ist mit dem Angebot eine technische Bemusterung einzureichen.
+
+Gemäß DIN 18360 werden alle integrierten Bauteile mit einer
+Einzelfläche bis 2,5 m² in der Position Küchenlüftungs-/
+Paneel-/Profilflachdecke übermessen. Nachdem es sich bei den 
+Lichtbändern umkonstruktive Elemente handelt, werden diese 
+Grundflächen, unabhängig von der Einzelfläche, nicht in Abzug gebracht.
+
+komplett liefern und montieren
+

@@ -1,0 +1,49 @@
+Küchenlüftungshaube
+
+Küchenlüftungshaube zur energieeffizienten Erfassung von Kochwrasen in gewerblichen Küchen,  zertifiziert nach den HACCP-Richtlinien,  bestehend aus:
+
+Dimensionierung
+Die Festlegung der Luftmenge sowie der Haubenabmessungen erfolgt gem. EN 16282-1 oder VDI 2052. Die Dimensionierung der Abluftanschluss-Stutzen erfolgt gem. EN 16282-2.
+
+Gehäuse
+Die Küchenlüftungshaube besteht aus mindestens 1 mm starkem, gebürstetem Chromnickelstahl, Werkstoff-Nr. 1.4301 (AISI 304). Die unteren Schweißnähte sind durchgehend flüssigkeitsdicht und verhindern so ein Tropfen von Kondensat und erhöhen Robustheit, Reinigungsfähigkeit und optisches Erscheinungsbild. Sämtliche sichtbaren Schweißnähte sind dem Schliffbild angepasst.
+Die Ablufterfassung erfolgt mittig über 2 V-förmig angeordnete Abscheiderreihen.
+
+Aerosolabscheider
+Die Aerosolabscheider, Typ -FC, bestehen aus Chromnickelstahl,  Werkstoff-Nr. 1.4301 (AISI 304), hochglanzpoliert. Sie entsprechen den Anforderungen der EN 16282-6, Bauart F-2.
+FC-Abscheider zeichnen sich durch eine zweistufige Lamellenanordnung aus. Die Einzellamellen sind mit parallelen, geraden Schenkelansätzen und in allen zwei Ebenen mit einem durchgehenden Radius ausgeführt.   Diese Bauform erzeugt eine Wirbelkammer wie sie zur effizienten Abscheidung von festen oder flüssigen Partikeln aus der belasteten Küchenabluft erforderlich ist.
+Das geringe Gesamtgewicht von max. 2,8 kg (FC 500x500) ermöglicht eine einfache Handhabung. Zudem befinden sich auf der 1. Lamellenebene zwei CNS-Haltegriffe. Die Reinigung der Elemente kann in handelsüblichen Spülmaschinen vorgenommen werden.
+Der Abscheidegrad des FC-Abscheiders wurde gemäß Prüfvorgaben VDI 2052 getestet und liegt ab einer Partikelgröße von 5 µm bei 100 %. Ein entsprechendes Prüfprotokoll ist auf Verlangen vorzuweisen.
+
+Abluftstutzen
+An der Oberseite des Abluftgehäuses werden entsprechend der ermittelten Luftmenge in erforderlicher Anzahl und Größe Abluftstutzen angebracht. Die Höhe der Abluftstutzen beträgt 40mm. Jeder Abluftstutzen ist luftdicht ausgeführt und mit einer Vorrichtung zur werkzeuglosen Luftmengenfeineinstellung ausgerüstet.
+
+TAB-Anschlüsse und Luftstromausgleich
+Der Abluft-Volumenstrom kann über die integrierten TAB™-Messbuchsen ermittelt werden. Die Anschlussstutzen für die und Abluft werden inklusive Dichtung und Reguliereinrichtungen zur Feineinstellung geliefert. Der Abgleich des Lüftungskanalnetzes ist durch den auftraggeberseitigen Nachunternehmer Lüftung durchzuführen.
+
+LED Beleuchtung
+Die Lüftungshaube ist mit dem Halton Culinary Light LED-Lichtsystem ausgestattet, das speziell für den Einsatz in lebensmittelverarbeitenden Bereichen, abgestimmt auf die Reflexionsminderung in Verbindung mit Edelstahloberflächen, entwickelt wurde.
+Halton Culinary Light berücksichtigt speziell psycho-physiologische Aspekte wie Sehkomfort und Wohlbefinden sowie visuelle Ergonomie als auch Wirtschaftlichkeit und Betriebssicherheit. Gemäß DIN EN 12464 wird durch die spezielle Konstruktion der Reflektoren mit einem Abschirmwinkel von 35° die Blendung des Personals in dessen Gesichtsfeld vermieden (UGR < 19). DasLicht wird durch die Reflektoren gerichtet und tritt durch die speziell abgestimmte Streuscheibe homogen und leicht diffus aus. Die Kombination dieser beiden Effekte lässt Form und Struktur von Gegenständen deutlicher und kontrastreicher erscheinen (Modelling).
+Der Einsatz von hocheffizienten, neutralweißen LED‘ s mit einer Lichtfarbe von 4.000K bei gleichzeitiger hoher Farbwiedergabe Ra >80 sorgt für eine unverfälschte Wahrnehmung der betrachteten Gegenstände und Speisen.
+Die hocheffizienten LED‘ s führen zu Energieeinsparungen von bis zu 60% im Vergleich zu herkömmlichen Leuchtstoffröhren.
+Die SELV-konform betriebenen LED-Platinen sind in eine Aluminiummischkammer eingebettet, wodurch eine ausgezeichnete Wärmeableitung erreicht wird. Eine zusätzliche, satinierte Streuscheibe führt zu einer homogenen Durchmischung des emittierten Lichtes.
+Fugenlos in den Edelstahlgrundkörper eingeklebte ESG-Glasscheiben ermöglichen einfache Reinigung sowie Spritzwasserschutz von mindestens IP 65. 
+Diese Gesamtkonstruktion erlaubt eine einfache und hygienische Reinigung.
+Mit eingebautem Vorschaltgerät, dimm- und adressierbar über DALI-Bus, 230 V, 50/60 Hz. Geeignet für Gleichstrombetrieb.
+Der Hersteller kann ein beleuchtetes Firmenlogo (ca. 110 x 30mm) im Sichtbereich der Lüftungshaube positionieren.
+
+Technische Daten
+Haubenlänge: mm
+Haubentiefe: mm
+Haubenhöhe: mm
+Abluftmenge: m³/h
+Abscheidergröße: 500 x 350 x 20 mm
+Abscheideranzahl:  Stk.
+Schutzart Beleuchtung: IP54
+Druckverlust Abluft: ca. 60-70 Pa
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-AK-FC
+
+liefern
+

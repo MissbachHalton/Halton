@@ -1,0 +1,25 @@
+Umrüstung von T26 2x36W auf RIDI LED 1000mm
+
+Neue Leuchte inkl. Tragschiene, Verbindern und sonstige Zubehör :
+LED Geräteträger, Farbwiedergabe \u8805?  80 (Color Rendering Index), Lichtfarbe / Farbtemperatur 4000K (neutralweiß); multifunktionale elektronische Vorschaltgeräte (optional mit DALI-Dimmung), Funkentstörung gemäß EG-Richtlinien. LED-Linearmodule bestückt mit Mid-Power-LEDs für höchste Effizienz. Die Platinen sind zur optimalen Wärmeableitung vollflächig an das Aluminiumprofil angepresst.
+Die elektrische Verbindung zwischen Geräteträgern und Tragschiene erfolgt durch ein Steckergehäuse mit eingebautem Verdrehschutz und ebenfalls automatischer Zwangserdung. Die Phasenwahl ist am Steckergehäuse werkzeuglos einstellbar.
+
+Am Leuchtenbandende anschlussfertig auf Übergabepunkt verdrahtet, der gleichzeitig die Leistungsgrenze der Firma Halton darstellt.
+Eine zusätzliche Belüftung des Lichtkastengehäuses ist nicht erforderlich. 
+
+Technische Daten:
+f3 Länge der Leuchte: 1.000 mm
+Leistung pro Leuchte: 33 W
+Lichtfarbe: 4000 K
+Leuchtenlichtstrom: 5.400 lm
+Leuchteneffizienz: 145 lm/W
+Nicht dimmbar
+
+Das Herstellerdatenblatt kann auf Anfrage zur Verfügung gestellt werden.
+
+Fabrikat:Halton Foodservice GmbH
+Typ: HB-LED-U-36
+
+komplett liefern und montieren
+
+

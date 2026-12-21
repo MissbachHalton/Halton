@@ -1,0 +1,33 @@
+Halton FireWatch - Stand-Alone
+
+Elektronisches Brandfrüherkennungssystem mit integrierter Sensorik zur Erkennung und Signalisierung von Brandgefahren.
+
+Das Brandfrüherkennungssystem überwacht mittels\strike  \strike0 Thermografie-Sensorik die Oberflächen-Temperatur der kritischen Kochgeräte. Die Sensoren sind programmierbar, der Überwachungsbereich ist einstellbar, mehrere Geräte können mit einem Sensor überwacht werden. Zusätzlich überwacht das System die Temperatur im Abluftkanal.
+
+Ein Algorithmus bewertet kontinuierlich das Brandrisiko - bei Überschreitung definierter Grenzwerte wird ein zwei-stufiges Alarmsystem in Gang gesetzt:
+
+\u10625?  Stufe 1: Warnung -  atypischer Temperaturanstieg
+Darstellung am Display:Orangefarbener Warnhinweis
+Potentialfreier Kontakt zur Weiterleitung der Warnung
+
+\u10625?  Stufe 2: Alarm -  kritischer Temperaturanstieg
+Darstellung am Display: Rotfarbener Alarmhinweis
+Potentialfreier Kontakt zur Weiterleitung des Alarmes
+
+Bei beiden Stufen werden visuelle und akustische Signalgeber im jeweiligen Ablufterfassungsbereich aktiviert. Eine Signalweiterleitung an die Gebäudeautomatisierung ist auch mittels Modbus RTU möglich. Die Quittierung des Alarms erfolgt manuell am Display.
+
+Die Kombination mit einer IoT Control Plattform ermöglicht die Datenübertragung und -sicherung. Parameter können entsprechend den projektspezifischen Erfahrungen angepasst werden.
+
+Technische Daten:
+Arbeitsbereich Infrarot-Matrix-Sensor: 0 - 500 °C
+Matrix Infrarot-Sensor: 192 Messpunkte (16 x 12)
+Temperaturbeständigkeit NTC-Sensoren: 150 °C
+Anzahl Detektionszonen: 00 Zonen
+Anzahl Infrarot-Matrix-Sensoren: 00 Stk.
+Anzahl optischer/akustischer Signalgeber: 00 Stk.
+
+Fabrikat: Halton Foodservice GmbH
+Typ: HH-FW-SA
+
+komplett liefern und montieren
+
